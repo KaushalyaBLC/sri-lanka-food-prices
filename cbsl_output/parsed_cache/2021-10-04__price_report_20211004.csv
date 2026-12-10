@@ -1,0 +1,167 @@
+date,section,item,unit,price_type,market,prev_price,price,source_file
+2021-10-04,Vegetables,Beans,Rs./kg,Wholesale,Pettah,160.0,250.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Beans,Rs./kg,Wholesale,Dambulla,145.0,185.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Beans,Rs./kg,Retail,Pettah,200.0,280.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Beans,Rs./kg,Retail,Dambulla,,205.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Beans,Rs./kg,Retail,Narahenpita,240.0,340.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Carrot,Rs./kg,Wholesale,Pettah,80.0,90.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Carrot,Rs./kg,Wholesale,Dambulla,95.0,78.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Carrot,Rs./kg,Retail,Pettah,100.0,120.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Carrot,Rs./kg,Retail,Dambulla,,98.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Carrot,Rs./kg,Retail,Narahenpita,140.0,160.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Cabbage,Rs./kg,Wholesale,Pettah,95.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Cabbage,Rs./kg,Wholesale,Dambulla,95.0,75.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Cabbage,Rs./kg,Retail,Pettah,130.0,130.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Cabbage,Rs./kg,Retail,Dambulla,,95.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Cabbage,Rs./kg,Retail,Narahenpita,180.0,180.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Tomato,Rs./kg,Wholesale,Pettah,60.0,60.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Tomato,Rs./kg,Wholesale,Dambulla,48.0,43.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Tomato,Rs./kg,Retail,Pettah,80.0,80.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Tomato,Rs./kg,Retail,Dambulla,,63.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Tomato,Rs./kg,Retail,Narahenpita,80.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Brinjal,Rs./kg,Wholesale,Pettah,160.0,160.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Brinjal,Rs./kg,Wholesale,Dambulla,165.0,165.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Brinjal,Rs./kg,Retail,Pettah,200.0,200.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Brinjal,Rs./kg,Retail,Dambulla,,185.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Brinjal,Rs./kg,Retail,Narahenpita,220.0,240.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Pumpkin,Rs./kg,Wholesale,Pettah,55.0,55.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Pumpkin,Rs./kg,Wholesale,Dambulla,63.0,53.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Pumpkin,Rs./kg,Retail,Pettah,80.0,80.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Pumpkin,Rs./kg,Retail,Dambulla,,73.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Pumpkin,Rs./kg,Retail,Narahenpita,110.0,75.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Snake gourd,Rs./kg,Wholesale,Pettah,100.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Snake gourd,Rs./kg,Wholesale,Dambulla,105.0,85.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Snake gourd,Rs./kg,Retail,Pettah,130.0,130.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Snake gourd,Rs./kg,Retail,Dambulla,,105.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Snake gourd,Rs./kg,Retail,Narahenpita,180.0,180.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Green Chilli,Rs./kg,Wholesale,Pettah,110.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Green Chilli,Rs./kg,Wholesale,Dambulla,135.0,95.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Green Chilli,Rs./kg,Retail,Pettah,145.0,130.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Green Chilli,Rs./kg,Retail,Dambulla,,115.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Green Chilli,Rs./kg,Retail,Narahenpita,200.0,240.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Lime,Rs./kg,Wholesale,Pettah,275.0,350.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Lime,Rs./kg,Wholesale,Dambulla,295.0,295.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Lime,Rs./kg,Retail,Pettah,325.0,400.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Lime,Rs./kg,Retail,Dambulla,,315.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Vegetables,Lime,Rs./kg,Retail,Narahenpita,350.0,480.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (Local),Rs./kg,Wholesale,Pettah,204.0,230.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (Local),Rs./kg,Wholesale,Dambulla,215.0,198.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (Local),Rs./kg,Retail,Pettah,260.0,260.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (Local),Rs./kg,Retail,Dambulla,,208.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (lmp),Rs./kg,Wholesale,Pettah,191.0,198.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (lmp),Rs./kg,Wholesale,Dambulla,155.0,198.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (lmp),Rs./kg,Retail,Pettah,280.0,280.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (lmp),Rs./kg,Retail,Dambulla,,208.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Red Onion (lmp),Rs./kg,Retail,Narahenpita,320.0,350.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Local),Rs./kg,Wholesale,Pettah,116.0,140.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Local),Rs./kg,Wholesale,Dambulla,113.0,143.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Local),Rs./kg,Retail,Pettah,,160.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Local),Rs./kg,Retail,Dambulla,,153.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Local),Rs./kg,Retail,Narahenpita,200.0,,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Imp),Rs./kg,Wholesale,Pettah,126.0,135.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Imp),Rs./kg,Wholesale,Dambulla,123.0,108.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Imp),Rs./kg,Retail,Pettah,130.0,170.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Imp),Rs./kg,Retail,Dambulla,,118.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Big Onion (Imp),Rs./kg,Retail,Narahenpita,140.0,150.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Local),Rs./kg,Wholesale,Pettah,143.0,146.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Local),Rs./kg,Wholesale,Dambulla,105.0,118.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Local),Rs./kg,Retail,Pettah,160.0,160.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Local),Rs./kg,Retail,Dambulla,,128.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Local),Rs./kg,Retail,Narahenpita,200.0,180.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Imp),Rs./kg,Wholesale,Pettah,114.0,123.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Imp),Rs./kg,Wholesale,Dambulla,128.0,133.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Imp),Rs./kg,Retail,Pettah,130.0,130.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Imp),Rs./kg,Retail,Dambulla,,143.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Potato (Imp),Rs./kg,Retail,Narahenpita,140.0,150.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Pettah,507.0,507.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Dambulla,515.0,518.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Dried Chilli (Imp),Rs./kg,Retail,Pettah,530.0,530.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Dried Chilli (Imp),Rs./kg,Retail,Dambulla,,528.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Dried Chilli (Imp),Rs./kg,Retail,Narahenpita,580.0,580.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Coconut (Avg.),Rs./Nut,Wholesale,Pettah,75.0,75.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Coconut (Avg.),Rs./Nut,Wholesale,Dambulla,53.0,59.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Coconut (Avg.),Rs./Nut,Retail,Dambulla,,64.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Coconut (Avg.),Rs./Nut,Retail,Narahenpita,80.0,80.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Coconut oil,Rs./Ltr,Wholesale,Pettah,505.0,496.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Coconut oil,Rs./Ltr,Retail,Pettah,550.0,530.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Coconut oil,Rs./Ltr,Retail,Narahenpita,570.0,570.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Dhal,Rs./kg,Wholesale,Pettah,233.0,232.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Dhal,Rs./kg,Retail,Narahenpita,260.0,250.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Sugar (White),Rs./kg,Wholesale,Pettah,119.0,122.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Sugar (White),Rs./kg,Retail,Pettah,122.0,,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Sugar (White),Rs./kg,Retail,Narahenpita,122.0,122.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Egg (White),Rs./Each,Wholesale,Pettah,14.0,15.5,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Egg (White),Rs./Each,Retail,Pettah,14.5,16.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Egg (White),Rs./Each,Retail,Narahenpita,17.0,18.5,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Katta,Rs./kg,Wholesale,Pettah,1075.0,1075.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Katta,Rs./kg,Retail,Pettah,1400.0,1400.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Katta,Rs./kg,Retail,Narahenpita,1800.0,1800.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Sprat,Rs./kg,Wholesale,Pettah,593.0,573.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Sprat,Rs./kg,Retail,Pettah,750.0,750.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Other,Sprat,Rs./kg,Retail,Narahenpita,1000.0,1000.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Banana (Sour),Rs./kg,Wholesale,Pettah,55.0,55.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Banana (Sour),Rs./kg,Wholesale,Dambulla,48.0,53.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Banana (Sour),Rs./kg,Retail,Pettah,80.0,80.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Banana (Sour),Rs./kg,Retail,Dambulla,,73.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Banana (Sour),Rs./kg,Retail,Narahenpita,100.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Papaw,Rs./kg,Wholesale,Pettah,100.0,95.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Papaw,Rs./kg,Wholesale,Dambulla,68.0,53.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Papaw,Rs./kg,Retail,Pettah,120.0,120.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Papaw,Rs./kg,Retail,Dambulla,,73.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Papaw,Rs./kg,Retail,Narahenpita,140.0,160.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Pineapple,Rs./kg,Wholesale,Dambulla,168.0,168.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Pineapple,Rs./kg,Retail,Pettah,140.0,150.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Pineapple,Rs./kg,Retail,Dambulla,,188.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Pineapple,Rs./kg,Retail,Narahenpita,240.0,230.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Apple (Imp),Rs./Each,Retail,Pettah,55.0,55.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Apple (Imp),Rs./Each,Retail,Narahenpita,100.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Orange (Imp),Rs./Each,Retail,Pettah,75.0,75.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fruits,Orange (Imp),Rs./Each,Retail,Narahenpita,90.0,90.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Samba,Rs./kg,Wholesale,Pettah,133.0,133.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Samba,Rs./kg,Wholesale,Marandagahamula,125.0,125.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Samba,Rs./kg,Retail,Pettah,,136.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Samba,Rs./kg,Retail,Narahenpita,140.0,140.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Nadu,Rs./kg,Wholesale,Pettah,110.0,112.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Nadu,Rs./kg,Wholesale,Marandagahamula,111.0,108.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Nadu,Rs./kg,Retail,Pettah,,118.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Nadu,Rs./kg,Retail,Dambulla,103.0,103.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Nadu,Rs./kg,Retail,Narahenpita,115.0,115.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (White),Rs./kg,Wholesale,Pettah,106.0,101.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,103.0,103.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (White),Rs./kg,Retail,Pettah,,105.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (White),Rs./kg,Retail,Dambulla,100.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (White),Rs./kg,Retail,Narahenpita,110.0,115.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (Red),Rs./kg,Wholesale,Pettah,95.0,101.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,100.0,96.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (Red),Rs./kg,Retail,Pettah,,112.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (Red),Rs./kg,Retail,Dambulla,100.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Rice,Kekulu (Red),Rs./kg,Retail,Narahenpita,100.0,100.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Kelawalla,Rs./kg,Wholesale,Negombo,650.0,670.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Kelawalla,Rs./kg,Retail,Negombo,,920.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Kelawalla,Rs./kg,Retail,Negombo,,940.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Kelawalla,Rs./kg,Retail,Narahenpita,990.0,1600.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Thalapath,Rs./kg,Wholesale,Negombo,,1050.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Thalapath,Rs./kg,Retail,Negombo,,1280.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Thalapath,Rs./kg,Retail,Narahenpita,1120.0,1780.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Balaya,Rs./kg,Wholesale,Peliyagoda,420.0,350.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Balaya,Rs./kg,Retail,Narahenpita,540.0,380.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Paraw,Rs./kg,Wholesale,Peliyagoda,,800.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Paraw,Rs./kg,Wholesale,Negombo,700.0,700.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Paraw,Rs./kg,Retail,Negombo,,1200.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Paraw,Rs./kg,Retail,Negombo,,1200.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Paraw,Rs./kg,Retail,Narahenpita,,1700.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Salaya,Rs./kg,Wholesale,Peliyagoda,,80.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Salaya,Rs./kg,Wholesale,Negombo,190.0,110.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Salaya,Rs./kg,Retail,Negombo,,250.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Salaya,Rs./kg,Retail,Negombo,,180.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Salaya,Rs./kg,Retail,Narahenpita,180.0,160.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Hurulla,Rs./kg,Wholesale,Peliyagoda,420.0,300.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Hurulla,Rs./kg,Wholesale,Negombo,420.0,290.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Hurulla,Rs./kg,Retail,Negombo,,540.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Hurulla,Rs./kg,Retail,Negombo,,420.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Hurulla,Rs./kg,Retail,Narahenpita,540.0,490.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Linna,Rs./kg,Wholesale,Peliyagoda,,380.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Linna,Rs./kg,Wholesale,Negombo,510.0,380.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Linna,Rs./kg,Retail,Negombo,,630.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Linna,Rs./kg,Retail,Negombo,,490.0,2021-10-04__price_report_20211004.pdf
+2021-10-04,Fish,Linna,Rs./kg,Retail,Narahenpita,,480.0,2021-10-04__price_report_20211004.pdf

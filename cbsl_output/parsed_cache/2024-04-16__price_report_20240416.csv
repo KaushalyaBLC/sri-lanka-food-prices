@@ -1,0 +1,99 @@
+date,section,item,unit,price_type,market,prev_price,price,source_file
+2024-04-16,Vegetables,Beans,Rs./kg,Wholesale,Pettah,200.0,130.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Beans,Rs./kg,Wholesale,Dambulla,,165.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Beans,Rs./kg,Retail,Pettah,230.0,180.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Beans,Rs./kg,Retail,Dambulla,,195.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Carrot,Rs./kg,Wholesale,Pettah,300.0,280.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Carrot,Rs./kg,Wholesale,Dambulla,,245.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Carrot,Rs./kg,Retail,Pettah,330.0,330.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Carrot,Rs./kg,Retail,Dambulla,,275.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Cabbage,Rs./kg,Wholesale,Pettah,250.0,180.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Cabbage,Rs./kg,Wholesale,Dambulla,,155.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Cabbage,Rs./kg,Retail,Pettah,280.0,230.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Cabbage,Rs./kg,Retail,Dambulla,,185.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Tomato,Rs./kg,Wholesale,Pettah,100.0,100.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Tomato,Rs./kg,Wholesale,Dambulla,,45.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Tomato,Rs./kg,Retail,Pettah,150.0,150.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Tomato,Rs./kg,Retail,Dambulla,,75.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Brinjal,Rs./kg,Wholesale,Pettah,350.0,300.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Brinjal,Rs./kg,Wholesale,Dambulla,,125.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Brinjal,Rs./kg,Retail,Pettah,380.0,350.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Brinjal,Rs./kg,Retail,Dambulla,,155.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Pumpkin,Rs./kg,Wholesale,Pettah,150.0,150.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Pumpkin,Rs./kg,Wholesale,Dambulla,,95.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Pumpkin,Rs./kg,Retail,Pettah,180.0,200.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Pumpkin,Rs./kg,Retail,Dambulla,,125.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Snake gourd,Rs./kg,Wholesale,Pettah,150.0,200.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Snake gourd,Rs./kg,Wholesale,Dambulla,,55.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Snake gourd,Rs./kg,Retail,Pettah,180.0,250.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Snake gourd,Rs./kg,Retail,Dambulla,,85.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Green Chilli,Rs./kg,Wholesale,Pettah,200.0,170.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Green Chilli,Rs./kg,Wholesale,Dambulla,,115.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Green Chilli,Rs./kg,Retail,Pettah,230.0,220.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Green Chilli,Rs./kg,Retail,Dambulla,,145.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Lime,Rs./kg,Wholesale,Pettah,650.0,750.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Lime,Rs./kg,Wholesale,Dambulla,,675.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Lime,Rs./kg,Retail,Pettah,680.0,800.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Vegetables,Lime,Rs./kg,Retail,Dambulla,,705.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Onion (Local),Rs./kg,Wholesale,Pettah,290.0,375.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Onion (Local),Rs./kg,Wholesale,Dambulla,,265.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Onion (Local),Rs./kg,Retail,Pettah,350.0,450.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Onion (Local),Rs./kg,Retail,Dambulla,,285.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Onion (lmp),Rs./kg,Wholesale,Pettah,,370.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Onion (lmp),Rs./kg,Wholesale,Dambulla,,240.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Onion (lmp),Rs./kg,Retail,Dambulla,,260.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Big Onion (Imp),Rs./kg,Wholesale,Pettah,300.0,398.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Big Onion (Imp),Rs./kg,Wholesale,Dambulla,,435.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Big Onion (Imp),Rs./kg,Retail,Pettah,450.0,520.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Big Onion (Imp),Rs./kg,Retail,Dambulla,,455.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Potato (Local),Rs./kg,Wholesale,Pettah,,350.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Potato (Local),Rs./kg,Wholesale,Dambulla,,235.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Potato (Local),Rs./kg,Retail,Pettah,,400.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Potato (Local),Rs./kg,Retail,Dambulla,,255.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Potato (Imp),Rs./kg,Wholesale,Pettah,140.0,210.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Potato (Imp),Rs./kg,Retail,Pettah,170.0,220.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Pettah,650.0,750.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Dambulla,,625.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Dried Chilli (Imp),Rs./kg,Retail,Pettah,780.0,850.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Dried Chilli (Imp),Rs./kg,Retail,Dambulla,,655.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Coconut (Avg.),Rs./Nut,Wholesale,Pettah,,92.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Coconut (Avg.),Rs./Nut,Wholesale,Dambulla,,83.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Coconut (Avg.),Rs./Nut,Retail,Pettah,,120.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Coconut (Avg.),Rs./Nut,Retail,Dambulla,,88.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Coconut oil,Rs./Ltr,Wholesale,Pettah,533.0,533.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Coconut oil,Rs./Ltr,Retail,Pettah,600.0,560.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Dhal,Rs./kg,Wholesale,Pettah,280.0,285.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Red Dhal,Rs./kg,Retail,Pettah,300.0,300.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Sugar (White),Rs./kg,Wholesale,Pettah,260.0,255.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Sugar (White),Rs./kg,Retail,Pettah,280.0,270.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Egg (White),Rs./Each,Wholesale,Pettah,,48.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Katta (Imp),Rs./kg,Wholesale,Pettah,,1700.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Katta (Imp),Rs./kg,Retail,Pettah,,2000.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Sprat (Imp),Rs./kg,Wholesale,Pettah,900.0,1000.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Other,Sprat (Imp),Rs./kg,Retail,Pettah,1100.0,1200.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Banana (Sour),Rs./kg,Wholesale,Pettah,250.0,250.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Banana (Sour),Rs./kg,Wholesale,Dambulla,,135.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Banana (Sour),Rs./kg,Retail,Pettah,280.0,250.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Banana (Sour),Rs./kg,Retail,Dambulla,,165.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Papaw,Rs./kg,Wholesale,Pettah,230.0,200.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Papaw,Rs./kg,Wholesale,Dambulla,,120.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Papaw,Rs./kg,Retail,Pettah,250.0,250.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Papaw,Rs./kg,Retail,Dambulla,,150.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Pineapple,Rs./kg,Retail,Pettah,,600.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Apple (Imp),Rs./Each,Retail,Pettah,180.0,185.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fruits,Orange (Imp),Rs./Each,Retail,Pettah,180.0,170.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Samba,Rs./kg,Wholesale,Pettah,,250.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Samba,Rs./kg,Wholesale,Marandagahamula,238.0,233.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Samba,Rs./kg,Retail,Pettah,,260.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Nadu,Rs./kg,Wholesale,Pettah,205.0,205.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Nadu,Rs./kg,Wholesale,Marandagahamula,202.0,202.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Nadu,Rs./kg,Retail,Pettah,220.0,220.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Kekulu (White),Rs./kg,Wholesale,Pettah,195.0,200.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,193.0,193.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Kekulu (White),Rs./kg,Retail,Pettah,210.0,220.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Kekulu (Red),Rs./kg,Wholesale,Pettah,180.0,195.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,165.0,164.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Kekulu (Red),Rs./kg,Retail,Pettah,200.0,210.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Ponni Samba (Imp),Rs./kg,Wholesale,Pettah,245.0,260.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Rice,Ponni Samba (Imp),Rs./kg,Retail,Pettah,265.0,280.0,2024-04-16__price_report_20240416.pdf
+2024-04-16,Fish,Salaya,Rs./kg,Wholesale,Peliyagoda,,300.0,2024-04-16__price_report_20240416.pdf

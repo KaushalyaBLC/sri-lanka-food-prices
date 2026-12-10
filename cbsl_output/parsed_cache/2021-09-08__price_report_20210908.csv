@@ -1,0 +1,37 @@
+date,section,item,unit,price_type,market,prev_price,price,source_file
+2021-09-08,Other,Red Onion (Local),Rs./kg,Wholesale,Pettah,230.0,223.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Red Onion (lmp),Rs./kg,Wholesale,Pettah,,245.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Big Onion (Local),Rs./kg,Wholesale,Pettah,,145.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Big Onion (Imp),Rs./kg,Wholesale,Pettah,118.0,124.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Potato (Local),Rs./kg,Wholesale,Pettah,157.0,163.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Potato (Imp),Rs./kg,Wholesale,Pettah,128.0,122.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Pettah,535.0,520.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Coconut oil,Rs./Ltr,Wholesale,Pettah,523.0,520.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Dhal,Rs./kg,Wholesale,Pettah,248.0,245.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Sugar (White),Rs./kg,Wholesale,Pettah,120.0,118.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Egg (White),Rs./Each,Wholesale,Pettah,15.5,15.5,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Katta,Rs./kg,Wholesale,Pettah,1250.0,1250.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Other,Sprat,Rs./kg,Wholesale,Pettah,625.0,625.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Samba,Rs./kg,Wholesale,Pettah,103.0,102.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Samba,Rs./kg,Wholesale,Marandagahamula,102.0,101.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Nadu,Rs./kg,Wholesale,Pettah,97.0,97.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Nadu,Rs./kg,Wholesale,Marandagahamula,97.0,97.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Kekulu (White),Rs./kg,Wholesale,Pettah,94.0,94.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,95.0,94.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Kekulu (Red),Rs./kg,Wholesale,Pettah,93.0,93.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Rice,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,94.0,93.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Kelawalla,Rs./kg,Wholesale,Peliyagoda,700.0,700.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Kelawalla,Rs./kg,Wholesale,Negombo,570.0,580.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Kelawalla,Rs./kg,Retail,Negombo,890.0,890.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Thalapath,Rs./kg,Wholesale,Negombo,970.0,,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Thalapath,Rs./kg,Retail,Negombo,1200.0,,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Balaya,Rs./kg,Wholesale,Peliyagoda,400.0,400.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Paraw,Rs./kg,Wholesale,Peliyagoda,800.0,,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Paraw,Rs./kg,Wholesale,Negombo,720.0,,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Paraw,Rs./kg,Retail,Negombo,840.0,,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Salaya,Rs./kg,Wholesale,Peliyagoda,120.0,160.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Salaya,Rs./kg,Wholesale,Negombo,170.0,130.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Salaya,Rs./kg,Retail,Negombo,240.0,200.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Hurulla,Rs./kg,Wholesale,Peliyagoda,500.0,480.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Hurulla,Rs./kg,Wholesale,Negombo,,380.0,2021-09-08__price_report_20210908.pdf
+2021-09-08,Fish,Hurulla,Rs./kg,Retail,Negombo,,500.0,2021-09-08__price_report_20210908.pdf

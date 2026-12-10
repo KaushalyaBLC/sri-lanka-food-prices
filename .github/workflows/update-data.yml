@@ -1,0 +1,62 @@
+name: Update CBSL price data
+
+on:
+  schedule:
+    - cron: "30 14 * * *"   # 14:30 UTC = 8:00 PM Sri Lanka time, every day
+  workflow_dispatch:         # "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write            # commit the new data and update the release
+
+concurrency:
+  group: update-data
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch new reports and rebuild the dataset
+        run: python cbsl_price_scraper.py --refresh-index
+
+      - name: Commit new data
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cbsl_report_index.tsv cbsl_output/parsed_cache cbsl_output/monthly
+          [ -f cbsl_output/not_found.txt ] && git add cbsl_output/not_found.txt
+          if git diff --cached --quiet; then
+            echo "No new data."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            latest=$(ls cbsl_output/monthly | tail -1)
+            last_date=$(tail -1 "cbsl_output/monthly/$latest" | cut -d, -f1)
+            git commit -m "Data update: reports up to $last_date"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "last_date=$last_date" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Publish full CSV and Excel to the "data-latest" release
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view data-latest >/dev/null 2>&1 || \
+            gh release create data-latest --title "Latest data" \
+              --notes "Full dataset, rebuilt daily by the Update CBSL price data workflow."
+          gh release edit data-latest \
+            --notes "Full dataset with reports up to ${{ steps.commit.outputs.last_date }}. Rebuilt daily by the workflow."
+          gh release upload data-latest cbsl_output/cbsl_prices.csv cbsl_output/cbsl_prices.xlsx --clobber

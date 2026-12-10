@@ -1,0 +1,78 @@
+date,section,item,unit,price_type,market,prev_price,price,source_file
+2020-11-30,Vegetables,Beans,Rs./kg,Wholesale,Dambulla,235.0,195.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Beans,Rs./kg,Retail,Dambulla,255.0,215.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Beans,Rs./kg,Retail,Narahenpita,240.0,260.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Carrot,Rs./kg,Wholesale,Dambulla,148.0,155.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Carrot,Rs./kg,Retail,Dambulla,168.0,175.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Carrot,Rs./kg,Retail,Narahenpita,150.0,200.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Cabbage,Rs./kg,Wholesale,Dambulla,23.0,33.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Cabbage,Rs./kg,Retail,Dambulla,43.0,53.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Cabbage,Rs./kg,Retail,Narahenpita,50.0,60.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Tomato,Rs./kg,Wholesale,Dambulla,53.0,48.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Tomato,Rs./kg,Retail,Dambulla,73.0,68.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Tomato,Rs./kg,Retail,Narahenpita,70.0,70.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Brinjal,Rs./kg,Wholesale,Dambulla,105.0,138.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Brinjal,Rs./kg,Retail,Dambulla,125.0,158.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Brinjal,Rs./kg,Retail,Narahenpita,120.0,140.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Pumpkin,Rs./kg,Wholesale,Dambulla,68.0,68.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Pumpkin,Rs./kg,Retail,Dambulla,88.0,88.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Pumpkin,Rs./kg,Retail,Narahenpita,90.0,100.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Snake gourd,Rs./kg,Wholesale,Dambulla,105.0,125.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Snake gourd,Rs./kg,Retail,Dambulla,125.0,145.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Vegetables,Snake gourd,Rs./kg,Retail,Narahenpita,130.0,140.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Red Onion (Local),Rs./kg,Wholesale,Dambulla,315.0,305.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Red Onion (Local),Rs./kg,Retail,Dambulla,325.0,315.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Red Onion (Local),Rs./kg,Retail,Narahenpita,340.0,360.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Big Onion (Imp),Rs./kg,Wholesale,Dambulla,130.0,128.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Big Onion (Imp),Rs./kg,Retail,Dambulla,140.0,138.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Big Onion (Imp),Rs./kg,Retail,Narahenpita,150.0,170.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Potato (Local),Rs./kg,Wholesale,Dambulla,,148.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Potato (Local),Rs./kg,Retail,Dambulla,,158.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Potato (Local),Rs./kg,Retail,Narahenpita,210.0,250.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Potato (Imp),Rs./kg,Retail,Narahenpita,170.0,170.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Dambulla,498.0,498.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Dried Chilli (Imp),Rs./kg,Retail,Dambulla,508.0,508.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Dried Chilli (Imp),Rs./kg,Retail,Narahenpita,550.0,550.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Coconut (Avg.),Rs./Nut,Wholesale,Dambulla,74.0,79.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Coconut (Avg.),Rs./Nut,Retail,Dambulla,79.0,84.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Coconut (Avg.),Rs./Nut,Retail,Narahenpita,80.0,80.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Coconut oil,Rs./Ltr,Retail,Narahenpita,480.0,480.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Dhal,Rs./kg,Retail,Narahenpita,185.0,185.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Sugar (White),Rs./kg,Retail,Narahenpita,125.0,125.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Egg (White),Rs./Each,Retail,Narahenpita,17.0,17.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Katta,Rs./kg,Retail,Narahenpita,1600.0,1600.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Sprat,Rs./kg,Retail,Narahenpita,850.0,850.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Green Chilli,Rs./kg,Wholesale,Dambulla,195.0,295.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Green Chilli,Rs./kg,Retail,Dambulla,215.0,315.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Green Chilli,Rs./kg,Retail,Narahenpita,220.0,400.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Lime,Rs./kg,Wholesale,Dambulla,195.0,195.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Lime,Rs./kg,Retail,Dambulla,215.0,215.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Other,Lime,Rs./kg,Retail,Narahenpita,240.0,230.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Banana (Sour),Rs./kg,Wholesale,Dambulla,45.0,53.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Banana (Sour),Rs./kg,Retail,Dambulla,65.0,73.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Banana (Sour),Rs./kg,Retail,Narahenpita,80.0,80.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Papaw,Rs./kg,Wholesale,Dambulla,23.0,28.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Papaw,Rs./kg,Retail,Dambulla,43.0,50.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Papaw,Rs./kg,Retail,Narahenpita,80.0,80.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Pineapple,Rs./kg,Wholesale,Dambulla,93.0,93.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Pineapple,Rs./kg,Retail,Dambulla,113.0,113.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Pineapple,Rs./kg,Retail,Narahenpita,120.0,120.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Apple (Imp),Rs./Each,Wholesale,Dambulla,51.0,51.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fruits,Orange (Imp),Rs./Each,Wholesale,Dambulla,50.0,50.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Samba,Rs./kg,Wholesale,Marandagahamula,117.0,119.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Samba,Rs./kg,Retail,Dambulla,124.0,124.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Nadu,Rs./kg,Wholesale,Marandagahamula,98.0,99.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Nadu,Rs./kg,Retail,Dambulla,104.0,104.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Nadu,Rs./kg,Retail,Narahenpita,96.0,96.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,95.0,96.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Kekulu (White),Rs./kg,Retail,Dambulla,95.0,95.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Kekulu (White),Rs./kg,Retail,Narahenpita,93.0,93.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,95.0,96.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Kekulu (Red),Rs./kg,Retail,Dambulla,95.0,95.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Rice,Kekulu (Red),Rs./kg,Retail,Narahenpita,93.0,93.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fish,Kelawalla,Rs./kg,Retail,Narahenpita,960.0,960.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fish,Thalapath,Rs./kg,Retail,Narahenpita,1050.0,1100.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fish,Balaya,Rs./kg,Retail,Narahenpita,360.0,380.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fish,Paraw,Rs./kg,Retail,Narahenpita,320.0,320.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fish,Salaya,Rs./kg,Retail,Narahenpita,260.0,260.0,2020-11-30__price_report_20201130_e.pdf
+2020-11-30,Fish,Hurulla,Rs./kg,Retail,Narahenpita,520.0,520.0,2020-11-30__price_report_20201130_e.pdf

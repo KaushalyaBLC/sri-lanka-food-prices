@@ -1,0 +1,23 @@
+# VS Code extension runtime files (contain local paths), not GitHub workflows
+.github/modernize/
+
+# Large or rebuilt outputs: the full CSV/Excel are published on the "data-latest" release
+cbsl_output/pdfs/
+cbsl_output/*.part
+cbsl_output/cbsl_prices.csv
+cbsl_output/cbsl_prices.xlsx
+cbsl_output/log.csv
+cbsl_output/logs/
+cbsl_output/run_daily.lock
+
+# Forecasting / local pipeline: not published yet
+cbsl_forecast.py
+run_daily.py
+cbsl_output/forecast*.csv
+cbsl_output/backtest*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

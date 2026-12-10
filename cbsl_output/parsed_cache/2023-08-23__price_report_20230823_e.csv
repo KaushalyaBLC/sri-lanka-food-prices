@@ -1,0 +1,160 @@
+date,section,item,unit,price_type,market,prev_price,price,source_file
+2023-08-23,Vegetables,Beans,Rs./kg,Wholesale,Pettah,350.0,320.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Beans,Rs./kg,Wholesale,Dambulla,310.0,375.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Beans,Rs./kg,Retail,Pettah,400.0,370.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Beans,Rs./kg,Retail,Dambulla,340.0,405.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Beans,Rs./kg,Retail,Narahenpita,400.0,400.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Carrot,Rs./kg,Wholesale,Pettah,350.0,350.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Carrot,Rs./kg,Wholesale,Dambulla,290.0,375.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Carrot,Rs./kg,Retail,Pettah,400.0,400.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Carrot,Rs./kg,Retail,Dambulla,320.0,405.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Carrot,Rs./kg,Retail,Narahenpita,400.0,440.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Cabbage,Rs./kg,Wholesale,Pettah,150.0,150.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Cabbage,Rs./kg,Wholesale,Dambulla,135.0,160.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Cabbage,Rs./kg,Retail,Pettah,200.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Cabbage,Rs./kg,Retail,Dambulla,165.0,190.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Cabbage,Rs./kg,Retail,Narahenpita,240.0,240.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Tomato,Rs./kg,Wholesale,Pettah,100.0,100.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Tomato,Rs./kg,Wholesale,Dambulla,50.0,70.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Tomato,Rs./kg,Retail,Pettah,150.0,150.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Tomato,Rs./kg,Retail,Dambulla,80.0,100.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Tomato,Rs./kg,Retail,Narahenpita,200.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Brinjal,Rs./kg,Wholesale,Pettah,150.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Brinjal,Rs./kg,Wholesale,Dambulla,200.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Brinjal,Rs./kg,Retail,Pettah,200.0,250.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Brinjal,Rs./kg,Retail,Dambulla,230.0,230.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Brinjal,Rs./kg,Retail,Narahenpita,400.0,360.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Pumpkin,Rs./kg,Wholesale,Pettah,80.0,80.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Pumpkin,Rs./kg,Wholesale,Dambulla,50.0,90.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Pumpkin,Rs./kg,Retail,Pettah,120.0,120.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Pumpkin,Rs./kg,Retail,Dambulla,80.0,120.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Pumpkin,Rs./kg,Retail,Narahenpita,180.0,180.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Snake gourd,Rs./kg,Wholesale,Pettah,130.0,140.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Snake gourd,Rs./kg,Wholesale,Dambulla,120.0,110.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Snake gourd,Rs./kg,Retail,Pettah,180.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Snake gourd,Rs./kg,Retail,Dambulla,150.0,140.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Snake gourd,Rs./kg,Retail,Narahenpita,320.0,280.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Green Chilli,Rs./kg,Wholesale,Pettah,400.0,400.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Green Chilli,Rs./kg,Wholesale,Dambulla,300.0,350.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Green Chilli,Rs./kg,Retail,Pettah,450.0,450.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Green Chilli,Rs./kg,Retail,Dambulla,330.0,380.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Green Chilli,Rs./kg,Retail,Narahenpita,600.0,600.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Lime,Rs./kg,Wholesale,Pettah,650.0,650.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Lime,Rs./kg,Wholesale,Dambulla,575.0,575.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Lime,Rs./kg,Retail,Pettah,700.0,700.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Lime,Rs./kg,Retail,Dambulla,605.0,605.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Vegetables,Lime,Rs./kg,Retail,Narahenpita,1000.0,1200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Onion (Local),Rs./kg,Wholesale,Pettah,277.0,255.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Onion (Local),Rs./kg,Wholesale,Dambulla,250.0,260.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Onion (Local),Rs./kg,Retail,Pettah,340.0,340.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Onion (Local),Rs./kg,Retail,Dambulla,270.0,280.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Onion (Local),Rs./kg,Retail,Narahenpita,480.0,480.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Big Onion (Imp),Rs./kg,Wholesale,Pettah,178.0,179.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Big Onion (Imp),Rs./kg,Wholesale,Dambulla,158.0,175.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Big Onion (Imp),Rs./kg,Retail,Pettah,200.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Big Onion (Imp),Rs./kg,Retail,Dambulla,178.0,195.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Big Onion (Imp),Rs./kg,Retail,Narahenpita,180.0,180.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Local),Rs./kg,Wholesale,Pettah,324.0,326.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Local),Rs./kg,Wholesale,Dambulla,325.0,315.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Local),Rs./kg,Retail,Pettah,324.0,340.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Local),Rs./kg,Retail,Dambulla,345.0,335.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Local),Rs./kg,Retail,Narahenpita,480.0,480.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Imp),Rs./kg,Wholesale,Pettah,168.0,167.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Imp),Rs./kg,Wholesale,Dambulla,173.0,170.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Imp),Rs./kg,Retail,Pettah,190.0,190.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Imp),Rs./kg,Retail,Dambulla,193.0,190.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Potato (Imp),Rs./kg,Retail,Narahenpita,200.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Pettah,1000.0,1017.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Dried Chilli (Imp),Rs./kg,Wholesale,Dambulla,950.0,975.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Dried Chilli (Imp),Rs./kg,Retail,Pettah,1180.0,1180.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Dried Chilli (Imp),Rs./kg,Retail,Dambulla,980.0,1005.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Dried Chilli (Imp),Rs./kg,Retail,Narahenpita,1200.0,1200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut (Avg.),Rs./Nut,Wholesale,Pettah,85.0,82.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut (Avg.),Rs./Nut,Wholesale,Dambulla,65.0,65.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut (Avg.),Rs./Nut,Retail,Pettah,120.0,120.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut (Avg.),Rs./Nut,Retail,Dambulla,70.0,70.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut (Avg.),Rs./Nut,Retail,Narahenpita,100.0,100.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut oil,Rs./Ltr,Wholesale,Pettah,523.0,523.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut oil,Rs./Ltr,Retail,Pettah,600.0,600.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Coconut oil,Rs./Ltr,Retail,Narahenpita,574.0,574.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Dhal,Rs./kg,Wholesale,Pettah,275.0,278.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Dhal,Rs./kg,Retail,Pettah,300.0,300.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Red Dhal,Rs./kg,Retail,Narahenpita,280.0,280.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Sugar (White),Rs./kg,Wholesale,Pettah,242.0,242.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Sugar (White),Rs./kg,Retail,Pettah,255.0,255.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Sugar (White),Rs./kg,Retail,Narahenpita,240.0,240.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Egg (White),Rs./Each,Wholesale,Pettah,43.0,43.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Egg (White),Rs./Each,Retail,Pettah,43.5,43.5,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Egg (White),Rs./Each,Retail,Narahenpita,43.0,43.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Katta,Rs./kg,Wholesale,Pettah,1650.0,1650.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Katta,Rs./kg,Retail,Pettah,2000.0,2000.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Katta,Rs./kg,Retail,Narahenpita,2800.0,2800.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Sprat (Imp),Rs./kg,Wholesale,Pettah,1000.0,1000.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Sprat (Imp),Rs./kg,Retail,Pettah,1200.0,1200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Other,Sprat (Imp),Rs./kg,Retail,Narahenpita,1600.0,1600.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Banana (Sour),Rs./kg,Wholesale,Pettah,180.0,180.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Banana (Sour),Rs./kg,Wholesale,Dambulla,150.0,170.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Banana (Sour),Rs./kg,Retail,Pettah,230.0,230.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Banana (Sour),Rs./kg,Retail,Dambulla,180.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Banana (Sour),Rs./kg,Retail,Narahenpita,290.0,290.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Papaw,Rs./kg,Wholesale,Pettah,230.0,230.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Papaw,Rs./kg,Wholesale,Dambulla,165.0,170.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Papaw,Rs./kg,Retail,Pettah,260.0,260.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Papaw,Rs./kg,Retail,Dambulla,195.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Papaw,Rs./kg,Retail,Narahenpita,290.0,290.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Pineapple,Rs./kg,Wholesale,Dambulla,615.0,625.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Pineapple,Rs./kg,Retail,Pettah,600.0,600.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Pineapple,Rs./kg,Retail,Dambulla,645.0,655.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Pineapple,Rs./kg,Retail,Narahenpita,750.0,750.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Apple (Imp),Rs./Each,Retail,Pettah,175.0,175.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Apple (Imp),Rs./Each,Retail,Narahenpita,250.0,250.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Orange (Imp),Rs./Each,Retail,Pettah,200.0,200.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fruits,Orange (Imp),Rs./Each,Retail,Narahenpita,220.0,220.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Samba,Rs./kg,Wholesale,Pettah,205.0,210.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Samba,Rs./kg,Wholesale,Marandagahamula,209.0,209.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Samba,Rs./kg,Retail,Pettah,220.0,220.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Samba,Rs./kg,Retail,Dambulla,240.0,240.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Samba,Rs./kg,Retail,Narahenpita,230.0,230.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Nadu,Rs./kg,Wholesale,Pettah,185.0,185.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Nadu,Rs./kg,Wholesale,Marandagahamula,181.0,181.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Nadu,Rs./kg,Retail,Pettah,195.0,195.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Nadu,Rs./kg,Retail,Dambulla,170.0,170.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Nadu,Rs./kg,Retail,Narahenpita,195.0,195.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (White),Rs./kg,Wholesale,Pettah,173.0,173.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (White),Rs./kg,Wholesale,Marandagahamula,168.0,168.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (White),Rs./kg,Retail,Pettah,180.0,180.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (White),Rs./kg,Retail,Dambulla,170.0,170.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (White),Rs./kg,Retail,Narahenpita,190.0,190.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (Red),Rs./kg,Wholesale,Pettah,145.0,145.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (Red),Rs./kg,Wholesale,Marandagahamula,151.0,151.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (Red),Rs./kg,Retail,Pettah,155.0,155.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (Red),Rs./kg,Retail,Dambulla,170.0,170.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (Red),Rs./kg,Retail,Narahenpita,165.0,165.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Ponni Samba (Imp),Rs./kg,Retail,Narahenpita,245.0,245.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Rice,Kekulu (White) (Imp),Rs./kg,Retail,Narahenpita,220.0,220.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Kelawalla,Rs./kg,Wholesale,Peliyagoda,1350.0,1300.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Kelawalla,Rs./kg,Wholesale,Negombo,1500.0,1500.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Kelawalla,Rs./kg,Retail,Negombo,1990.0,1990.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Kelawalla,Rs./kg,Retail,Narahenpita,2300.0,2300.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Thalapath,Rs./kg,Wholesale,Peliyagoda,1900.0,,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Thalapath,Rs./kg,Wholesale,Negombo,1700.0,1800.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Thalapath,Rs./kg,Retail,Negombo,2180.0,2150.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Thalapath,Rs./kg,Retail,Narahenpita,2380.0,2580.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Balaya,Rs./kg,Wholesale,Peliyagoda,750.0,800.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Balaya,Rs./kg,Retail,Narahenpita,990.0,,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Paraw,Rs./kg,Wholesale,Peliyagoda,1350.0,1300.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Paraw,Rs./kg,Wholesale,Negombo,1400.0,1300.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Paraw,Rs./kg,Retail,Negombo,2400.0,2100.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Paraw,Rs./kg,Retail,Narahenpita,1600.0,1800.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Salaya,Rs./kg,Wholesale,Peliyagoda,500.0,480.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Salaya,Rs./kg,Wholesale,Negombo,550.0,400.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Salaya,Rs./kg,Retail,Negombo,690.0,550.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Salaya,Rs./kg,Retail,Narahenpita,700.0,600.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Hurulla,Rs./kg,Wholesale,Peliyagoda,450.0,600.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Hurulla,Rs./kg,Wholesale,Negombo,600.0,570.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Hurulla,Rs./kg,Retail,Negombo,790.0,750.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Hurulla,Rs./kg,Retail,Narahenpita,,620.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Linna,Rs./kg,Wholesale,Peliyagoda,460.0,550.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Linna,Rs./kg,Wholesale,Negombo,500.0,490.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Linna,Rs./kg,Retail,Negombo,670.0,670.0,2023-08-23__price_report_20230823_e.pdf
+2023-08-23,Fish,Linna,Rs./kg,Retail,Narahenpita,560.0,680.0,2023-08-23__price_report_20230823_e.pdf
