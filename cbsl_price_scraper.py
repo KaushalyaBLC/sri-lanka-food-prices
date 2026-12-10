@@ -184,7 +184,7 @@ def download_all(index, pdf_dir, cache_dir, delay, session):
         print(f"[{i}/{len(todo)}] {r['date']} {r['file']}: {status[r['file']]}")
         time.sleep(delay)
     if not_found:
-        nf_file.write_text("\n".join(sorted(not_found)), encoding="utf-8")
+        nf_file.write_text("\n".join(sorted(not_found)) + "\n", encoding="utf-8", newline="\n")
     return status
 
 
@@ -306,7 +306,7 @@ def parse_with_cache(pdf_path, report_date, cache_dir):
         note = "parsed"
     except OlderLayout as e:
         df, note = pd.DataFrame(columns=OUT_COLS), str(e)
-    df.to_csv(cache, index=False)  # an empty cache file marks an older-layout PDF
+    df.to_csv(cache, index=False, lineterminator="\n")  # an empty cache file marks an older-layout PDF
     return df, note
 
 
