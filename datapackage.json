@@ -2,7 +2,7 @@
   "name": "sri-lanka-daily-food-prices-cbsl",
   "title": "Sri Lanka Daily Food Prices (CBSL Daily Price Report)",
   "description": "Daily wholesale and retail prices of food items in Sri Lankan markets from 28 July 2020, extracted from the Central Bank of Sri Lanka's Daily Price Report PDFs. See DATA.md.",
-  "homepage": "https://github.com/KaushalyaBLC/REPO_NAME",
+  "homepage": "https://github.com/KaushalyaBLC/sri-lanka-food-prices",
   "licenses": [
     {
       "name": "MIT",
@@ -27,7 +27,7 @@
       "name": "prices",
       "title": "All prices (latest)",
       "description": "Full dataset, replaced daily. The same table is split by month in cbsl_output/monthly/YYYY-MM.csv.",
-      "path": "https://github.com/KaushalyaBLC/REPO_NAME/releases/download/data-latest/cbsl_prices.csv",
+      "path": "https://github.com/KaushalyaBLC/sri-lanka-food-prices/releases/download/data-latest/cbsl_prices.csv",
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",

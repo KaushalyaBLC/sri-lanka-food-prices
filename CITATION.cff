@@ -11,8 +11,8 @@ abstract: >-
   from the Central Bank of Sri Lanka's Daily Price Report PDFs and updated daily.
 authors:
   - alias: KaushalyaBLC
-repository-code: "https://github.com/KaushalyaBLC/REPO_NAME"
-url: "https://github.com/KaushalyaBLC/REPO_NAME"
+repository-code: "https://github.com/KaushalyaBLC/sri-lanka-food-prices"
+url: "https://github.com/KaushalyaBLC/sri-lanka-food-prices"
 license: MIT
 keywords:
   - Sri Lanka

@@ -1,7 +1,7 @@
 # Sri Lanka Daily Food Prices (CBSL Daily Price Report)
 
-[![Update CBSL price data](https://github.com/KaushalyaBLC/REPO_NAME/actions/workflows/update-data.yml/badge.svg)](https://github.com/KaushalyaBLC/REPO_NAME/actions/workflows/update-data.yml)
-[![Last data update](https://img.shields.io/github/last-commit/KaushalyaBLC/REPO_NAME?label=last%20update)](https://github.com/KaushalyaBLC/REPO_NAME/commits)
+[![Update CBSL price data](https://github.com/KaushalyaBLC/sri-lanka-food-prices/actions/workflows/update-data.yml/badge.svg)](https://github.com/KaushalyaBLC/sri-lanka-food-prices/actions/workflows/update-data.yml)
+[![Last data update](https://img.shields.io/github/last-commit/KaushalyaBLC/sri-lanka-food-prices?label=last%20update)](https://github.com/KaushalyaBLC/sri-lanka-food-prices/commits)
 [![Code licence: MIT](https://img.shields.io/badge/code%20licence-MIT-blue.svg)](LICENSE)
 
 Daily wholesale and retail prices of 50+ food items in Sri Lankan markets, extracted from
@@ -34,7 +34,7 @@ monthly snapshot and cite it (see [Citing](#citing)).
 ```python
 import pandas as pd
 
-REPO = "KaushalyaBLC/REPO_NAME"   # this repository
+REPO = "KaushalyaBLC/sri-lanka-food-prices"   # this repository
 url = f"https://github.com/{REPO}/releases/download/data-latest/cbsl_prices.csv"
 df = pd.read_csv(url, parse_dates=["date"])
 
