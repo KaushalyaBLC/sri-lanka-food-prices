@@ -60,3 +60,17 @@ jobs:
           gh release edit data-latest \
             --notes "Full dataset with reports up to ${{ steps.commit.outputs.last_date }}. Rebuilt daily by the workflow."
           gh release upload data-latest cbsl_output/cbsl_prices.csv cbsl_output/cbsl_prices.xlsx --clobber
+
+      - name: Create this month's snapshot release (first run of the month)
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="data-$(date -u +%Y-%m)"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Snapshot $tag already exists."
+          else
+            gh release create "$tag" cbsl_output/cbsl_prices.csv cbsl_output/cbsl_prices.xlsx \
+              --title "Snapshot $(date -u +%Y-%m)" \
+              --notes "Fixed snapshot with reports up to ${{ steps.commit.outputs.last_date }}. This release is never changed; cite it for reproducible work."
+          fi

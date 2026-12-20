@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  If you use this dataset, please cite it as below, and credit the Central Bank of
+  Sri Lanka as the source of the data. For reproducible work, cite the monthly
+  snapshot release (data-YYYY-MM) you used.
+type: dataset
+title: "Sri Lanka Daily Food Prices (CBSL Daily Price Report)"
+abstract: >-
+  Daily wholesale and retail prices of more than 40 food items (vegetables, fruit,
+  rice, fish and other staples) in Sri Lankan markets from 28 July 2020, extracted
+  from the Central Bank of Sri Lanka's Daily Price Report PDFs and updated daily.
+authors:
+  - alias: KaushalyaBLC
+repository-code: "https://github.com/KaushalyaBLC/REPO_NAME"
+url: "https://github.com/KaushalyaBLC/REPO_NAME"
+license: MIT
+keywords:
+  - Sri Lanka
+  - food prices
+  - commodity prices
+  - Central Bank of Sri Lanka
+  - CBSL
+  - time series
+  - open data
+references:
+  - type: report
+    title: "Daily Price Report"
+    authors:
+      - name: "Central Bank of Sri Lanka"
+    url: "https://www.cbsl.gov.lk/en/statistics/economic-indicators/price-report"
+    notes: "Source of all price data in this dataset."

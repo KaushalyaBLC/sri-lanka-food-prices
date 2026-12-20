@@ -1,0 +1,47 @@
+name: Data error
+description: A value in the dataset does not match the CBSL report
+title: "Data error: <item>, <date>"
+labels: ["data error"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please check the value against the original CBSL report PDF first.
+        The `source_file` column gives the PDF's file name.
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      placeholder: "2026-01-13"
+    validations:
+      required: true
+  - type: input
+    id: item
+    attributes:
+      label: Item, price type and market
+      placeholder: "Linna, Retail, Negombo"
+    validations:
+      required: true
+  - type: input
+    id: dataset_value
+    attributes:
+      label: Value in the dataset
+      placeholder: "12220"
+    validations:
+      required: true
+  - type: input
+    id: report_value
+    attributes:
+      label: Value printed in the CBSL report
+      placeholder: "1220"
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the report PDF
+      placeholder: "https://www.cbsl.gov.lk/sites/default/files/cbslweb_documents/statistics/pricerpt/..."
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else

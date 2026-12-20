@@ -1,0 +1,29 @@
+name: New item name
+description: CBSL uses a new name for an item, or two names should be merged or split
+title: "Item name: <name>"
+labels: ["item names"]
+body:
+  - type: input
+    id: printed
+    attributes:
+      label: Name as printed in the report, and its section
+      placeholder: "Other, Red Onion (Imp)"
+    validations:
+      required: true
+  - type: input
+    id: standard
+    attributes:
+      label: Suggested standard name (item_std) and section (section_std)
+      placeholder: "Other, Red Onion (Imp)"
+    validations:
+      required: true
+  - type: input
+    id: since
+    attributes:
+      label: First report date with this name
+      placeholder: "2026-11-05"
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Why it is the same product (or a different one)
+      description: For example, the price continues across the change, or both names appear in the same report.

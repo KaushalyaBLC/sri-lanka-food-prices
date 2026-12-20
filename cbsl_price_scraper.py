@@ -37,6 +37,7 @@ Re-running is cheap: downloaded PDFs and parsed results are cached.
 import argparse
 import datetime as dt
 import html
+import os
 import re
 import sys
 import time
@@ -337,6 +338,9 @@ def add_standard_names(data):
         print(f"WARNING: {len(new)} item name(s) not in {NAMES_FILE.name}; add them:")
         for _, r in new.iterrows():
             print(f"    {r['section']},{r['item']}")
+            if os.environ.get("GITHUB_ACTIONS"):  # shows on the workflow run's summary page
+                print(f"::warning title=New item name::{r['section']},{r['item']} is not in "
+                      f"{NAMES_FILE.name}")
     data["section_std"] = data["section_std"].fillna(data["section"])
     data["item_std"] = data["item_std"].fillna(data["item"])
     return data

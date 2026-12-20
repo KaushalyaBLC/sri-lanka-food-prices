@@ -1,5 +1,9 @@
 # Sri Lanka Daily Food Prices (CBSL Daily Price Report)
 
+[![Update CBSL price data](https://github.com/KaushalyaBLC/REPO_NAME/actions/workflows/update-data.yml/badge.svg)](https://github.com/KaushalyaBLC/REPO_NAME/actions/workflows/update-data.yml)
+[![Last data update](https://img.shields.io/github/last-commit/KaushalyaBLC/REPO_NAME?label=last%20update)](https://github.com/KaushalyaBLC/REPO_NAME/commits)
+[![Code licence: MIT](https://img.shields.io/badge/code%20licence-MIT-blue.svg)](LICENSE)
+
 Daily wholesale and retail prices of 50+ food items in Sri Lankan markets, extracted from
 the Central Bank of Sri Lanka's
 [Daily Price Report](https://www.cbsl.gov.lk/en/statistics/economic-indicators/price-report)
@@ -22,6 +26,10 @@ report every evening.
 | `cbsl_prices.csv` | [latest release](../../releases/tag/data-latest) | Python, R, Power BI: one long table |
 | `cbsl_prices.xlsx` | [latest release](../../releases/tag/data-latest) | Excel: `prices` (long table), `wide` (one column per standard item, price type and market) and `log` sheets |
 | `YYYY-MM.csv` | [`cbsl_output/monthly/`](cbsl_output/monthly) | one month at a time, or following changes in git |
+| Monthly snapshots | [releases](../../releases) tagged `data-YYYY-MM` | reproducible work: fixed copies that are never changed |
+
+`data-latest` is replaced every day. If others need to repeat your analysis, use a
+monthly snapshot and cite it (see [Citing](#citing)).
 
 ```python
 import pandas as pd
@@ -59,6 +67,8 @@ rows for the same date, `item_std`, price type and market.
 years (for example `Dhal` became `Red Dhal`), so the raw `item` column has 58 names for 43
 products. `item` and `section` are kept as printed so every row can be traced back to its
 report. A few values are misread from the PDFs: see [DATA.md](DATA.md#known-issues).
+Local names such as Balaya, Kelawalla or Kekulu are explained in the
+[glossary](DATA.md#glossary-of-local-names).
 
 ## How it works
 
@@ -88,7 +98,11 @@ cbsl_output/
   monthly/YYYY-MM.csv         the dataset, one file per month
   not_found.txt               reports listed by CBSL whose PDF no longer exists (skipped)
 .github/workflows/            daily update workflow
-DATA.md                       data card: coverage, item names, known issues
+datapackage.json              machine-readable description of the files and columns
+DATA.md                       data card: methodology, coverage, names, known issues
+CHANGELOG.md                  changes to columns, names and processing
+CONTRIBUTING.md               reporting errors, adding item names, changing the code
+MAINTAINING.md                what to do when the daily update fails
 ```
 
 ### Run it yourself
@@ -102,6 +116,17 @@ python cbsl_price_scraper.py --no-download            # rebuild from what is alr
 
 Output goes to `cbsl_output/` (`--out-dir` to change it). The scraper waits 1 second
 between requests (`--delay`).
+
+## Citing
+
+Use the **Cite this repository** button on GitHub (from [`CITATION.cff`](CITATION.cff)),
+name the snapshot release you used, and credit the Central Bank of Sri Lanka as the
+source of the data.
+
+## Contributing
+
+Found a wrong value or a new item name? Open an issue with the matching form. See
+[CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Data source, licence and disclaimer
 

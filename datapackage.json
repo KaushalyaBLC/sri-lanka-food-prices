@@ -1,0 +1,211 @@
+{
+  "name": "sri-lanka-daily-food-prices-cbsl",
+  "title": "Sri Lanka Daily Food Prices (CBSL Daily Price Report)",
+  "description": "Daily wholesale and retail prices of food items in Sri Lankan markets from 28 July 2020, extracted from the Central Bank of Sri Lanka's Daily Price Report PDFs. See DATA.md.",
+  "homepage": "https://github.com/KaushalyaBLC/REPO_NAME",
+  "licenses": [
+    {
+      "name": "MIT",
+      "path": "https://opensource.org/licenses/MIT",
+      "title": "MIT (code only; the price data is the Central Bank of Sri Lanka's, see README)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Central Bank of Sri Lanka, Daily Price Report",
+      "path": "https://www.cbsl.gov.lk/en/statistics/economic-indicators/price-report"
+    }
+  ],
+  "keywords": [
+    "Sri Lanka",
+    "food prices",
+    "CBSL",
+    "time series"
+  ],
+  "resources": [
+    {
+      "name": "prices",
+      "title": "All prices (latest)",
+      "description": "Full dataset, replaced daily. The same table is split by month in cbsl_output/monthly/YYYY-MM.csv.",
+      "path": "https://github.com/KaushalyaBLC/REPO_NAME/releases/download/data-latest/cbsl_prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "type": "date",
+            "description": "Report date.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "section",
+            "type": "string",
+            "description": "Section as printed in the report."
+          },
+          {
+            "name": "item",
+            "type": "string",
+            "description": "Commodity name exactly as printed in the report.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "section_std",
+            "type": "string",
+            "description": "Standard section.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Fish",
+                "Fruits",
+                "Other",
+                "Rice",
+                "Vegetables"
+              ]
+            }
+          },
+          {
+            "name": "item_std",
+            "type": "string",
+            "description": "Standard item name, the same for a product in every year (see item_names.csv).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Price unit.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Rs./Each",
+                "Rs./Ltr",
+                "Rs./Nut",
+                "Rs./kg"
+              ]
+            }
+          },
+          {
+            "name": "price_type",
+            "type": "string",
+            "description": "Retail or wholesale price.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Retail",
+                "Wholesale"
+              ]
+            }
+          },
+          {
+            "name": "market",
+            "type": "string",
+            "description": "Market the price is for.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "Dambulla",
+                "Marandagahamula",
+                "Narahenpita",
+                "Negombo",
+                "Peliyagoda",
+                "Pettah"
+              ]
+            }
+          },
+          {
+            "name": "prev_price",
+            "type": "number",
+            "description": "Price on the previous report day, as printed in this report (Sri Lankan rupees).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "price",
+            "type": "number",
+            "description": "Price on this report day (Sri Lankan rupees). Empty if the market did not report.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "source_file",
+            "type": "string",
+            "description": "CBSL PDF the row came from (local file name: date__original name).",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "change",
+            "type": "number",
+            "description": "price - prev_price."
+          },
+          {
+            "name": "change_pct",
+            "type": "number",
+            "description": "change as a percentage of prev_price, rounded to 2 decimals."
+          }
+        ],
+        "primaryKey": [
+          "date",
+          "item_std",
+          "price_type",
+          "market"
+        ],
+        "missingValues": [
+          ""
+        ]
+      }
+    },
+    {
+      "name": "item_names",
+      "title": "Item name mapping",
+      "description": "Printed item names and their standard names.",
+      "path": "item_names.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "section",
+            "type": "string",
+            "description": "Section as printed."
+          },
+          {
+            "name": "item",
+            "type": "string",
+            "description": "Item as printed."
+          },
+          {
+            "name": "section_std",
+            "type": "string",
+            "description": "Standard section."
+          },
+          {
+            "name": "item_std",
+            "type": "string",
+            "description": "Standard item name."
+          },
+          {
+            "name": "note",
+            "type": "string",
+            "description": "Why the name is mapped."
+          }
+        ],
+        "primaryKey": [
+          "section",
+          "item"
+        ]
+      }
+    }
+  ]
+}
