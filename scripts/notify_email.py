@@ -113,7 +113,13 @@ def main():
         server = smtplib.SMTP(host, port, timeout=30)
         server.starttls(context=ctx)
     with server:
-        server.login(user, pw)
+        try:
+            server.login(user, pw)
+        except (smtplib.SMTPAuthenticationError, smtplib.SMTPServerDisconnected) as e:
+            # Gmail answers a wrong password with 535 and often closes the connection at
+            # once, which smtplib reports as a disconnect
+            sys.exit(f"SMTP login rejected for {host}: check SMTP_USER and SMTP_PASS "
+                     f"(for Gmail, the app password may be revoked). ({type(e).__name__})")
         server.send_message(msg, to_addrs=[t.strip() for t in to.split(",") if t.strip()])
     print(f"Email sent to {len(to.split(','))} recipient(s).")
     return 0
