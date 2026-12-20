@@ -165,6 +165,10 @@ until the parser is fixed (see below).
 - **Items in the wrong section** in the reports (Green Chilli and Lime to December
   2020; Apple, Orange and Pineapple on 7 and 8 January 2021) are corrected in
   `section_std`; `section` keeps what was printed.
+- **Reports that cannot be read.** Four reports after July 2020 are not in the dataset
+  because their PDFs are not in the usual form: 2022-03-16 (one page), 2025-09-24 and
+  2025-09-25 (no text, probably scanned images) and 2026-04-15 (one small page). Reading
+  them would need OCR.
 - **Re-issued reports.** When CBSL published two files for the same day, only the later
   file is used.
 - **Sinhala and draft versions** of reports are skipped when an English version exists.

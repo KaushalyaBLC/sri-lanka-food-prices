@@ -10,12 +10,19 @@ see [DATA.md](DATA.md#methodology) and the README.
 - **Run summary page:** warnings, such as new item names, are shown at the top.
 - **Commit history:** each data commit says which report date it brought the data up to.
 
-## Email summaries
+## Alert emails
 
-After each run that adds data, the workflow emails a summary: new reports and rows, the
-latest report date, the biggest retail price changes, and any warnings (the subject then
-starts with "[Action needed]"). Failed runs are reported by GitHub's own notification
-email (Settings > Notifications > Actions).
+The workflow emails only when something needs attention: when **any step fails**, or when
+the scraper raises a **warning**. A normal run sends nothing. The scraper warns when:
+
+- a report from the last 14 days cannot be downloaded;
+- a newly parsed report gives no rows or fewer than 25 (layout change, scanned PDF);
+- a report cannot be parsed at all;
+- a report uses an item name that is not in `item_names.csv`;
+- the CBSL site has listed no new report for more than 7 days.
+
+Warnings also appear at the top of the run's summary page. GitHub's own notification
+email for failed runs (Settings > Notifications > Actions) comes in addition to this one.
 
 The email is sent by [`scripts/notify_email.py`](scripts/notify_email.py) and needs these
 **repository secrets** (Settings > Secrets and variables > Actions). Without them the step
@@ -31,8 +38,8 @@ skips sending and the run still succeeds.
 | `MAIL_FROM` | `CBSL prices <account@gmail.com>` | optional, default `SMTP_USER` |
 
 With the GitHub CLI: `gh secret set SMTP_PASS` (it asks for the value, so it is not saved
-in your shell history). To preview the email without sending:
-`python scripts/notify_email.py --dry-run`.
+in your shell history). To preview an alert without sending:
+`python scripts/notify_email.py --status failure --log scrape.log --dry-run`.
 
 ## Common situations
 

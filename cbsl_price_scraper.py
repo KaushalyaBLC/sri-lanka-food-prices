@@ -86,6 +86,20 @@ NUM_RE = re.compile(r"^-?[\d,]+(\.\d+)?$")
 OUT_COLS = ["date", "section", "item", "unit", "price_type", "market", "prev_price", "price", "source_file"]
 
 
+# ================================================================ warnings
+FIRST_2PAGE_REPORT = dt.date(2020, 7, 28)
+RECENT_DAYS = 14        # download problems are reported only for reports this recent
+MIN_ROWS = 25           # a new report with fewer rows is reported (lockdown days had ~30)
+STALE_DAYS = 7          # no new report listed for this long is reported
+
+
+def warn(msg):
+    """Print a warning the workflow (and run_daily.py) turns into an alert email."""
+    print(f"WARNING: {msg}")
+    if os.environ.get("GITHUB_ACTIONS"):  # also shown on the workflow run's summary page
+        print(f"::warning::{msg}")
+
+
 # ================================================================ report index
 def title_to_date(title):
     m = re.search(r"(\d{1,2})[\s.]+([A-Za-z]+|\d{1,2})[\s.]+(\d{4})", title)
@@ -184,6 +198,9 @@ def download_all(index, pdf_dir, cache_dir, delay, session):
         except requests.RequestException as e:
             status[r["file"]] = f"error: {e}"
         print(f"[{i}/{len(todo)}] {r['date']} {r['file']}: {status[r['file']]}")
+        recent = (dt.date.today() - r["date"]).days <= RECENT_DAYS
+        if recent and status[r["file"]] != "downloaded":
+            warn(f"could not download the {r['date']} report ({r['file']}): {status[r['file']]}")
         time.sleep(delay)
     if not_found:
         nf_file.write_text("\n".join(sorted(not_found)) + "\n", encoding="utf-8", newline="\n")
@@ -334,13 +351,8 @@ def add_standard_names(data):
     names = pd.read_csv(NAMES_FILE, usecols=["section", "item", "section_std", "item_std"])
     data = data.merge(names, on=["section", "item"], how="left")
     new = data.loc[data["item_std"].isna(), ["section", "item"]].drop_duplicates()
-    if len(new):
-        print(f"WARNING: {len(new)} item name(s) not in {NAMES_FILE.name}; add them:")
-        for _, r in new.iterrows():
-            print(f"    {r['section']},{r['item']}")
-            if os.environ.get("GITHUB_ACTIONS"):  # shows on the workflow run's summary page
-                print(f"::warning title=New item name::{r['section']},{r['item']} is not in "
-                      f"{NAMES_FILE.name}")
+    for _, r in new.iterrows():
+        warn(f"new item name not in {NAMES_FILE.name}: {r['section']},{r['item']}")
     data["section_std"] = data["section_std"].fillna(data["section"])
     data["item_std"] = data["item_std"].fillna(data["item"])
     return data
@@ -366,6 +378,9 @@ def main():
     index = refresh_index(session, a.delay) if a.refresh_index else load_index()
     if index.empty:
         sys.exit(f"No report index. Put {INDEX_FILE.name} next to this script or use --refresh-index.")
+    if a.refresh_index and (dt.date.today() - index["date"].max()).days > STALE_DAYS:
+        warn(f"no new report listed on the CBSL site since {index['date'].max()} "
+             f"(more than {STALE_DAYS} days)")
     if a.start:
         index = index[index["date"] >= dt.date.fromisoformat(a.start)]
     if a.end:
@@ -389,8 +404,14 @@ def main():
             df, note = parse_with_cache(path, r["date"], cache_dir)
             frames.append(df)
             entry.update(parsed_rows=len(df), note=note)
+            if not note.startswith(("cached", "older layout (cached)")) and r["date"] >= FIRST_2PAGE_REPORT:
+                if len(df) == 0:
+                    warn(f"the {r['date']} report gave no rows ({note}); check its PDF: {r['file']}")
+                elif len(df) < MIN_ROWS:
+                    warn(f"the {r['date']} report gave only {len(df)} rows; check its PDF: {r['file']}")
         except Exception as e:
             entry.update(parsed_rows=0, note=f"error: {e}")
+            warn(f"could not parse the {r['date']} report ({r['file']}): {e}")
         log.append(entry)
         if i % 50 == 0:
             print(f"parsed {i}/{len(index)}")

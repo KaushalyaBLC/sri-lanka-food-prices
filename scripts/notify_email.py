@@ -1,17 +1,20 @@
 """
-Email a short summary after a data update (run by the GitHub Actions workflow).
+Email an alert when the data pipeline fails or the scraper raises a warning.
 
-Settings come from environment variables (GitHub secrets in the workflow):
+Successful runs without warnings send nothing. Uses only the Python standard library,
+so it can still send when installing the dependencies was what failed.
+
+Settings come from environment variables (GitHub secrets in the workflow), or from a
+file given with --env-file:
     SMTP_HOST, SMTP_PORT (default 587), SMTP_USER, SMTP_PASS, MAIL_TO (comma-separated),
-    MAIL_FROM (optional, default SMTP_USER)
-and from the workflow:
-    NEW_REPORTS, NEW_ROWS, LAST_DATE, RUN_URL
+    MAIL_FROM (optional, default SMTP_USER), RUN_URL (optional link to the run)
 
 If SMTP_HOST, SMTP_USER, SMTP_PASS or MAIL_TO is missing, nothing is sent and the
-script exits successfully, so forks and local runs work without email settings.
+script exits successfully.
 
-    python scripts/notify_email.py --log scrape.log            # send
-    python scripts/notify_email.py --log scrape.log --dry-run  # print the email instead
+    python scripts/notify_email.py --status failure --log scrape.log
+    python scripts/notify_email.py --status success --log scrape.log   # sends only if the log has warnings
+    python scripts/notify_email.py --status failure --log scrape.log --dry-run
 """
 import argparse
 import os
@@ -21,90 +24,52 @@ import sys
 from email.message import EmailMessage
 from pathlib import Path
 
-import pandas as pd
-
-ROOT = Path(__file__).resolve().parent.parent
-CSV = ROOT / "cbsl_output" / "cbsl_prices.csv"
+LOG_TAIL_LINES = 40
 
 
-def warnings_from_log(log_path):
-    if not log_path or not Path(log_path).exists():
-        return []
-    lines = Path(log_path).read_text(encoding="utf-8", errors="replace").splitlines()
-    out = []
-    for i, line in enumerate(lines):
-        if line.startswith("WARNING"):
-            out.append(line)
-            # the scraper lists the names on the indented lines that follow
-            out += [l.strip() for l in lines[i + 1:] if l.startswith("    ")][:20]
-    return out
+def read_env_file(path):
+    for line in Path(path).read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            k, v = line.split("=", 1)
+            os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
 
 
-def biggest_moves(n=5):
-    """Largest retail price changes on the latest report day (median across markets)."""
-    df = pd.read_csv(CSV, usecols=["date", "item_std", "price_type", "prev_price", "price"])
-    last = df["date"].max()
-    d = df[(df["date"] == last) & (df["price_type"] == "Retail")].dropna(subset=["price", "prev_price"])
-    g = d.groupby("item_std")[["prev_price", "price"]].median()
-    g = g[g["prev_price"] > 0]
-    g["pct"] = (g["price"] / g["prev_price"] - 1) * 100
-    g = g[g["pct"] != 0].sort_values("pct")
-    fmt = lambda r: f"  {r.Index:<22} Rs {r.prev_price:>8,.0f} -> {r.price:>8,.0f}  ({r.pct:+.1f}%)"
-    up = [fmt(r) for r in g.tail(n)[::-1].itertuples() if r.pct > 0]
-    down = [fmt(r) for r in g.head(n).itertuples() if r.pct < 0]
-    return last, up, down
+def build_message(status, log_path, where):
+    lines = []
+    if log_path and Path(log_path).exists():
+        lines = Path(log_path).read_text(encoding="utf-8", errors="replace").splitlines()
+    warnings = [l[len("WARNING: "):] for l in lines if l.startswith("WARNING: ")]
+    failed = status != "success"
+    if not failed and not warnings:
+        return None
 
-
-def build_message(log_path):
-    env = os.environ
-    new_reports = env.get("NEW_REPORTS", "?")
-    last_date = env.get("LAST_DATE", "?")
-    warns = warnings_from_log(log_path)
-
-    subject = f"CBSL prices: {new_reports} new report(s), data up to {last_date}"
-    if warns:
-        subject = "[Action needed] " + subject
-
-    body = [
-        f"The daily update added {new_reports} report(s) and {env.get('NEW_ROWS', '?')} rows.",
-        f"Latest report date: {last_date}",
-        "",
-    ]
-    if warns:
-        body += ["WARNINGS (see MAINTAINING.md):", *[f"  {w}" for w in warns], ""]
-    try:
-        last, up, down = biggest_moves()
-        body += [f"Biggest retail price changes on {last} (median across markets):"]
-        body += ["Up:", *(up or ["  none"]), "Down:", *(down or ["  none"]), ""]
-    except Exception as e:  # the summary must not stop the email
-        body += [f"(Price summary unavailable: {e})", ""]
-    if env.get("RUN_URL"):
-        body += [f"Workflow run: {env['RUN_URL']}"]
-
+    what = "FAILED" if failed else f"{len(warnings)} warning(s)"
     msg = EmailMessage()
-    msg["Subject"] = subject
-    msg["From"] = env.get("MAIL_FROM") or env.get("SMTP_USER", "")
-    msg["To"] = env.get("MAIL_TO", "")
+    msg["Subject"] = f"[CBSL prices] Pipeline {what}"
+    msg["From"] = os.environ.get("MAIL_FROM") or os.environ.get("SMTP_USER", "")
+    msg["To"] = os.environ.get("MAIL_TO", "")
+
+    body = [f"The CBSL price data pipeline ({where}) "
+            + ("failed." if failed else "finished with warnings."), ""]
+    if warnings:
+        body += ["Warnings:", *[f"  - {w}" for w in warnings], ""]
+    if failed:
+        body += [f"Last {LOG_TAIL_LINES} lines of the scraper output:" if lines
+                 else "The scraper produced no output (the run failed before or while starting it).", ""]
+        body += [f"  {l}" for l in lines[-LOG_TAIL_LINES:]] + [""]
+    if os.environ.get("RUN_URL"):
+        body += [f"Run: {os.environ['RUN_URL']}"]
+    body += ["What to do: see MAINTAINING.md in the repository."]
     msg.set_content("\n".join(body))
     return msg
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--log", help="scraper output, to include its warnings")
-    ap.add_argument("--dry-run", action="store_true", help="print the email instead of sending")
-    a = ap.parse_args()
-
-    msg = build_message(a.log)
-    if a.dry_run:
-        print(msg)
-        return 0
-
+def send(msg):
     host, user, pw, to = (os.environ.get(k) for k in ("SMTP_HOST", "SMTP_USER", "SMTP_PASS", "MAIL_TO"))
     if not (host and user and pw and to):
         print("Email settings not configured (SMTP_HOST/SMTP_USER/SMTP_PASS/MAIL_TO); not sending.")
-        return 0
-
+        return
     port = int(os.environ.get("SMTP_PORT") or 587)
     ctx = ssl.create_default_context()
     if port == 465:
@@ -121,7 +86,27 @@ def main():
             sys.exit(f"SMTP login rejected for {host}: check SMTP_USER and SMTP_PASS "
                      f"(for Gmail, the app password may be revoked). ({type(e).__name__})")
         server.send_message(msg, to_addrs=[t.strip() for t in to.split(",") if t.strip()])
-    print(f"Email sent to {len(to.split(','))} recipient(s).")
+    print(f"Alert email sent: {msg['Subject']}")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--status", default="success", help="success, failure or cancelled")
+    ap.add_argument("--log", help="scraper output; its WARNING lines are reported")
+    ap.add_argument("--where", default="GitHub Actions", help="where the pipeline ran, for the email text")
+    ap.add_argument("--env-file", help="read SMTP settings from this file (local runs)")
+    ap.add_argument("--dry-run", action="store_true", help="print the email instead of sending")
+    a = ap.parse_args()
+
+    if a.env_file and Path(a.env_file).exists():
+        read_env_file(a.env_file)
+    msg = build_message(a.status, a.log, a.where)
+    if msg is None:
+        print("No failure and no warnings: no email.")
+    elif a.dry_run:
+        print(msg)
+    else:
+        send(msg)
     return 0
 
 
