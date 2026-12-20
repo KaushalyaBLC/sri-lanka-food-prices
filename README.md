@@ -20,7 +20,7 @@ report every evening.
 | File | Where | Best for |
 |---|---|---|
 | `cbsl_prices.csv` | [latest release](../../releases/tag/data-latest) | Python, R, Power BI: one long table |
-| `cbsl_prices.xlsx` | [latest release](../../releases/tag/data-latest) | Excel: `prices` (long table), `wide` (one column per item, price type and market) and `log` sheets |
+| `cbsl_prices.xlsx` | [latest release](../../releases/tag/data-latest) | Excel: `prices` (long table), `wide` (one column per standard item, price type and market) and `log` sheets |
 | `YYYY-MM.csv` | [`cbsl_output/monthly/`](cbsl_output/monthly) | one month at a time, or following changes in git |
 
 ```python
@@ -30,8 +30,8 @@ REPO = "KaushalyaBLC/REPO_NAME"   # this repository
 url = f"https://github.com/{REPO}/releases/download/data-latest/cbsl_prices.csv"
 df = pd.read_csv(url, parse_dates=["date"])
 
-# Example: retail price of carrot in Pettah
-carrot = df.query("item == 'Carrot' and price_type == 'Retail' and market == 'Pettah'")
+# Example: retail price of carrot in Pettah (use item_std to follow an item over time)
+carrot = df.query("item_std == 'Carrot' and price_type == 'Retail' and market == 'Pettah'")
 ```
 
 ## Columns
@@ -39,8 +39,10 @@ carrot = df.query("item == 'Carrot' and price_type == 'Retail' and market == 'Pe
 | Column | Type | Meaning |
 |---|---|---|
 | `date` | date | report date (YYYY-MM-DD) |
-| `section` | text | `Vegetables`, `Fruits`, `Rice`, `Fish` or `Other` |
-| `item` | text | commodity name as printed in the report (see [name changes](DATA.md#item-names-and-renames)) |
+| `section` | text | section as printed in the report: `Vegetables`, `Fruits`, `Rice`, `Fish` or `Other` |
+| `item` | text | commodity name exactly as printed in the report |
+| `section_std` | text | standard section (corrects items CBSL listed in the wrong section) |
+| `item_std` | text | standard item name: the same product has the same name in every year (see [item names](DATA.md#item-names-and-renames)) |
 | `unit` | text | `Rs./kg`, `Rs./Each`, `Rs./Nut` or `Rs./Ltr` |
 | `price_type` | text | `Retail` or `Wholesale` |
 | `market` | text | market the price is for |
@@ -51,11 +53,12 @@ carrot = df.query("item == 'Carrot' and price_type == 'Retail' and market == 'Pe
 | `change_pct` | number | `change` as a percentage of `prev_price` |
 
 One row is one item, price type and market on one report day. There are no duplicate
-rows for the same date, item, price type and market.
+rows for the same date, `item_std`, price type and market.
 
-**Before analysing an item over time, read [DATA.md](DATA.md).** CBSL has renamed several
-items over the years (for example `Dhal` became `Red Dhal`), so one product can appear
-under more than one name, and a few values are misread from the PDFs.
+**Use `item_std` and `section_std` for analysis.** CBSL has renamed several items over the
+years (for example `Dhal` became `Red Dhal`), so the raw `item` column has 58 names for 43
+products. `item` and `section` are kept as printed so every row can be traced back to its
+report. A few values are misread from the PDFs: see [DATA.md](DATA.md#known-issues).
 
 ## How it works
 
@@ -65,7 +68,10 @@ under more than one name, and a few values are misread from the PDFs.
    Food Commodities" table with [pdfplumber](https://github.com/jsvine/pdfplumber).
 3. Each report's rows are kept in `cbsl_output/parsed_cache/`, so a report is never
    downloaded or parsed twice and the PDFs do not need to be kept.
-4. It rebuilds the full table and writes the monthly files and the CSV and Excel files.
+4. It rebuilds the full table, adds the standard names from
+   [`item_names.csv`](item_names.csv), and writes the monthly files and the CSV and Excel
+   files. A name that is not in `item_names.csv` (a new CBSL rename) keeps its printed name
+   and is reported in the run log.
 5. The workflow [`update-data.yml`](.github/workflows/update-data.yml) commits any new
    data and uploads the full files to the
    [`data-latest`](../../releases/tag/data-latest) release. It can also be run by hand
@@ -76,6 +82,7 @@ under more than one name, and a few values are misread from the PDFs.
 ```
 cbsl_price_scraper.py         scraper and parser
 cbsl_report_index.tsv         list of all reports: date and PDF file name
+item_names.csv                printed item names -> standard names
 cbsl_output/
   parsed_cache/               one CSV per report (the scraper's cache)
   monthly/YYYY-MM.csv         the dataset, one file per month

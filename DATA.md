@@ -62,8 +62,11 @@ The markets depend on the section:
 
 ## Item names and renames
 
-`item` is kept exactly as printed, so when CBSL renamed an item, it appears under more
-than one name. To follow an item over time, map the older names to the current one:
+CBSL has renamed items over the years, so the printed name in `item` changes. The
+`item_std` and `section_std` columns give every product one name and section for the
+whole period: 58 printed names become 43 standard items. The mapping is in
+[`item_names.csv`](item_names.csv) (`section`, `item` as printed → `section_std`,
+`item_std`, with a note). These are the names that are changed:
 
 | Name in the data | Used | Current name |
 |---|---|---|
@@ -80,13 +83,16 @@ than one name. To follow an item over time, map the older names to the current o
 | `Red Dhal1` | 15 Dec 2022 only | `Red Dhal` |
 | `Green Chillie`, then `Green Chilli` in section Other | Jul to Dec 2020 | `Green Chilli` (Vegetables) |
 | `Lime` in section Other | Jul to Dec 2020 | `Lime` (Vegetables) |
+| `Katta` | Jul 2020 to 22 Dec 2023 | `Katta (Imp)`: the price is the same on both sides of the change |
+| `Apple (Imp)`, `Orange (Imp)`, `Pineapple` in section Other | 7 and 8 Jan 2021 | same names, section Fruits |
 
-These are probably renames too, but check before merging:
+**Not merged:** `Sprat` (to Mar 2022) and `Sprat (Imp)` (from Nov 2021) are different
+products. Both were reported from November 2021 to March 2022 at very different prices
+(about Rs. 750 and Rs. 1,700 a kg retail at Pettah). The same applies to
+`Kekulu (White)` / `Kekulu (White) (Imp)` and `Nadu` / `Nadu (Imp)`.
 
-| Older name | Used | Newer name | Note |
-|---|---|---|---|
-| `Katta` | to Dec 2023 | `Katta (Imp)` | from 27 Dec 2023; no overlap |
-| `Sprat` | to Mar 2022 | `Sprat (Imp)` | from Nov 2021; both appear Nov 2021 to Mar 2022 |
+When a report uses a name that is not in `item_names.csv`, the row keeps its printed
+name in `item_std` and the run log shows a warning, so the new name can be added.
 
 ## Known issues
 
@@ -95,8 +101,9 @@ These are probably renames too, but check before merging:
   that are far from the item's usual range before relying on them. Very high prices are
   not always errors: carrot reached Rs. 2,100/kg in January 2024 and lime Rs. 2,500/kg
   in October 2025.
-- **Items in the wrong section.** On 7 and 8 January 2021, `Apple (Imp)`,
-  `Orange (Imp)` and `Pineapple` appear under section `Other`.
+- **Items in the wrong section** in the reports (Green Chilli and Lime to December
+  2020; Apple, Orange and Pineapple on 7 and 8 January 2021) are corrected in
+  `section_std`; `section` keeps what was printed.
 - **Re-issued reports.** When CBSL published two files for the same day, only the later
   file is used.
 - **Sinhala and draft versions** of reports are skipped when an English version exists.

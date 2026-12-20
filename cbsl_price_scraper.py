@@ -57,6 +57,7 @@ HEADERS = {
 }
 HERE = Path(__file__).resolve().parent
 INDEX_FILE = HERE / "cbsl_report_index.tsv"
+NAMES_FILE = HERE / "item_names.csv"
 MONTHS = {m: i for i, m in enumerate(
     ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
@@ -325,6 +326,22 @@ def write_monthly(data, month_dir):
     print(f"Monthly files: {changed} written in {month_dir}")
 
 
+# ================================================================ names
+def add_standard_names(data):
+    """Add section_std / item_std from item_names.csv. The raw section and item are kept
+    as printed; names not in the file keep their raw value and are reported."""
+    names = pd.read_csv(NAMES_FILE, usecols=["section", "item", "section_std", "item_std"])
+    data = data.merge(names, on=["section", "item"], how="left")
+    new = data.loc[data["item_std"].isna(), ["section", "item"]].drop_duplicates()
+    if len(new):
+        print(f"WARNING: {len(new)} item name(s) not in {NAMES_FILE.name}; add them:")
+        for _, r in new.iterrows():
+            print(f"    {r['section']},{r['item']}")
+    data["section_std"] = data["section_std"].fillna(data["section"])
+    data["item_std"] = data["item_std"].fillna(data["item"])
+    return data
+
+
 # ================================================================ main
 def main():
     ap = argparse.ArgumentParser(description="CBSL Daily Price Report -> Excel (full history)")
@@ -384,11 +401,14 @@ def main():
     # if a date has two files (re-issued report), keep the later file
     data = data.sort_values(["date", "source_file"]) \
                .drop_duplicates(["date", "section", "item", "price_type", "market"], keep="last")
-    data = data.sort_values(["date", "section", "item", "price_type", "market"])
+    data = add_standard_names(data)
+    data = data.sort_values(["date", "section_std", "item_std", "price_type", "market"])
     data["change"] = data["price"] - data["prev_price"]
     data["change_pct"] = (data["change"] / data["prev_price"] * 100).round(2)
+    data = data[["date", "section", "item", "section_std", "item_std"] + OUT_COLS[3:]
+                + ["change", "change_pct"]]
 
-    wide = data.assign(col=data["item"] + " | " + data["price_type"] + " | " + data["market"]) \
+    wide = data.assign(col=data["item_std"] + " | " + data["price_type"] + " | " + data["market"]) \
                .pivot_table(index="date", columns="col", values="price", aggfunc="first")
 
     data.to_csv(out_dir / "cbsl_prices.csv", index=False)
