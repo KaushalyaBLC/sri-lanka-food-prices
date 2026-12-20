@@ -24,3 +24,6 @@ venv/
 
 # Workflow scratch
 scrape.log
+
+# Local secrets (SMTP login for testing notify_email.py)
+.env
