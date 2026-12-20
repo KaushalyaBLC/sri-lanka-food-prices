@@ -10,6 +10,30 @@ see [DATA.md](DATA.md#methodology) and the README.
 - **Run summary page:** warnings, such as new item names, are shown at the top.
 - **Commit history:** each data commit says which report date it brought the data up to.
 
+## Email summaries
+
+After each run that adds data, the workflow emails a summary: new reports and rows, the
+latest report date, the biggest retail price changes, and any warnings (the subject then
+starts with "[Action needed]"). Failed runs are reported by GitHub's own notification
+email (Settings > Notifications > Actions).
+
+The email is sent by [`scripts/notify_email.py`](scripts/notify_email.py) and needs these
+**repository secrets** (Settings > Secrets and variables > Actions). Without them the step
+skips sending and the run still succeeds.
+
+| Secret | Example | Notes |
+|---|---|---|
+| `SMTP_HOST` | `smtp.gmail.com` | |
+| `SMTP_PORT` | `587` | optional, default 587 (STARTTLS); use 465 for SSL |
+| `SMTP_USER` | the sending account | |
+| `SMTP_PASS` | an app password | for Gmail, create an app password used only for this repository |
+| `MAIL_TO` | one address, or several separated by commas | |
+| `MAIL_FROM` | `CBSL prices <account@gmail.com>` | optional, default `SMTP_USER` |
+
+With the GitHub CLI: `gh secret set SMTP_PASS` (it asks for the value, so it is not saved
+in your shell history). To preview the email without sending:
+`python scripts/notify_email.py --dry-run`.
+
 ## Common situations
 
 | Situation | What it looks like | What to do |

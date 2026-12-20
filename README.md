@@ -85,7 +85,8 @@ Local names such as Balaya, Kelawalla or Kekulu are explained in the
 5. The workflow [`update-data.yml`](.github/workflows/update-data.yml) commits any new
    data and uploads the full files to the
    [`data-latest`](../../releases/tag/data-latest) release. It can also be run by hand
-   from the **Actions** tab.
+   from the **Actions** tab. After an update it can email a summary (new reports, biggest
+   price changes, warnings): see [MAINTAINING.md](MAINTAINING.md#email-summaries).
 
 ### Repository layout
 
@@ -99,6 +100,7 @@ cbsl_output/
   not_found.txt               reports listed by CBSL whose PDF no longer exists (skipped)
 .github/workflows/            daily update workflow
 datapackage.json              machine-readable description of the files and columns
+scripts/notify_email.py       email summary after each update
 DATA.md                       data card: methodology, coverage, names, known issues
 CHANGELOG.md                  changes to columns, names and processing
 CONTRIBUTING.md               reporting errors, adding item names, changing the code

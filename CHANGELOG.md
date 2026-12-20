@@ -10,6 +10,9 @@ the date of the change. Fixed copies of the data are on the monthly snapshot rel
 ## 2026-12-20
 
 ### Added
+- Email summary after each update with new data (`scripts/notify_email.py`): new
+  reports and rows, biggest retail price changes, and warnings. Configured with
+  repository secrets; see MAINTAINING.md.
 - Columns `section_std` and `item_std`: one standard section and name per product for
   the whole period (58 printed names become 43 products). The raw `section` and `item`
   columns are unchanged. The mapping is in `item_names.csv`.

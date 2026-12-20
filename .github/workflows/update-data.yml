@@ -28,7 +28,8 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Fetch new reports and rebuild the dataset
-        run: python cbsl_price_scraper.py --refresh-index
+        shell: bash   # bash here runs with pipefail, so a scraper failure still fails the step
+        run: python cbsl_price_scraper.py --refresh-index 2>&1 | tee scrape.log
 
       - name: Commit new data
         id: commit
@@ -41,6 +42,10 @@ jobs:
             echo "No new data."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
+            new_reports=$(git diff --cached --name-only --diff-filter=A cbsl_output/parsed_cache | wc -l)
+            new_rows=$(git diff --cached --numstat cbsl_output/monthly | awk '{s += $1 - $2} END {print s + 0}')
+            echo "new_reports=$new_reports" >> "$GITHUB_OUTPUT"
+            echo "new_rows=$new_rows" >> "$GITHUB_OUTPUT"
             latest=$(ls cbsl_output/monthly | tail -1)
             last_date=$(tail -1 "cbsl_output/monthly/$latest" | cut -d, -f1)
             git commit -m "Data update: reports up to $last_date"
@@ -74,3 +79,18 @@ jobs:
               --title "Snapshot $(date -u +%Y-%m)" \
               --notes "Fixed snapshot with reports up to ${{ steps.commit.outputs.last_date }}. This release is never changed; cite it for reproducible work."
           fi
+
+      - name: Email a summary of the update
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          MAIL_TO: ${{ secrets.MAIL_TO }}
+          MAIL_FROM: ${{ secrets.MAIL_FROM }}
+          NEW_REPORTS: ${{ steps.commit.outputs.new_reports }}
+          NEW_ROWS: ${{ steps.commit.outputs.new_rows }}
+          LAST_DATE: ${{ steps.commit.outputs.last_date }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python scripts/notify_email.py --log scrape.log
