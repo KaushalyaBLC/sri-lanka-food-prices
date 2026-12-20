@@ -8,7 +8,7 @@ Daily wholesale and retail prices of 50+ food items in Sri Lankan markets, extra
 the Central Bank of Sri Lanka's
 [Daily Price Report](https://www.cbsl.gov.lk/en/statistics/economic-indicators/price-report)
 PDFs and published as clean CSV and Excel files. A GitHub Actions workflow adds each new
-report every evening.
+report every weekday evening.
 
 | | |
 |---|---|
@@ -17,7 +17,7 @@ report every evening.
 | **Items** | vegetables, fruit, rice, fish and other staples (onions, potatoes, dhal, sugar, eggs, coconut, dried chilli, sprats) |
 | **Markets** | Pettah, Dambulla, Narahenpita, Marandagahamula (rice), Peliyagoda and Negombo (fish) |
 | **Prices** | retail and wholesale, for the report day and the previous report day |
-| **Updated** | every day at 8:00 PM Sri Lanka time |
+| **Updated** | Monday to Friday at 8:00 PM Sri Lanka time (CBSL publishes on weekdays) |
 
 ## Get the data
 
@@ -28,7 +28,7 @@ report every evening.
 | `YYYY-MM.csv` | [`cbsl_output/monthly/`](cbsl_output/monthly) | one month at a time, or following changes in git |
 | Monthly snapshots | [releases](../../releases) tagged `data-YYYY-MM` | reproducible work: fixed copies that are never changed |
 
-`data-latest` is replaced every day. If others need to repeat your analysis, use a
+`data-latest` is replaced whenever new data arrives. If others need to repeat your analysis, use a
 monthly snapshot and cite it (see [Citing](#citing)).
 
 ```python
@@ -82,7 +82,9 @@ Local names such as Balaya, Kelawalla or Kekulu are explained in the
    [`item_names.csv`](item_names.csv), and writes the monthly files and the CSV and Excel
    files. A name that is not in `item_names.csv` (a new CBSL rename) keeps its printed name
    and is reported in the run log.
-5. The workflow [`update-data.yml`](.github/workflows/update-data.yml) commits any new
+5. The workflow [`update-data.yml`](.github/workflows/update-data.yml) first checks,
+   in about 2 seconds and without installing anything, whether CBSL has published a new
+   report. If not, it stops there. Otherwise it runs the scraper, commits the new
    data and uploads the full files to the
    [`data-latest`](../../releases/tag/data-latest) release. It can also be run by hand
    from the **Actions** tab. If a step fails or the scraper raises a warning, it sends an
@@ -100,6 +102,7 @@ cbsl_output/
   not_found.txt               reports listed by CBSL whose PDF no longer exists (skipped)
 .github/workflows/            daily update workflow
 datapackage.json              machine-readable description of the files and columns
+scripts/check_new_reports.py  quick check for new reports, before anything is installed
 scripts/notify_email.py       alert email when the update fails or warns
 DATA.md                       data card: methodology, coverage, names, known issues
 CHANGELOG.md                  changes to columns, names and processing

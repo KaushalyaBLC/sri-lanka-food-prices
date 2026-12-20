@@ -2,8 +2,15 @@ name: Update CBSL price data
 
 on:
   schedule:
-    - cron: "30 14 * * *"   # 14:30 UTC = 8:00 PM Sri Lanka time, every day
+    - cron: "30 14 * * 1-5"  # 14:30 UTC = 8:00 PM Sri Lanka time, Monday to Friday
+                             # (CBSL reports are published on weekdays; a rare weekend
+                             # report is picked up on Monday)
   workflow_dispatch:         # "Run workflow" button on the Actions tab
+    inputs:
+      force:
+        description: "Rebuild even if there is no new report"
+        type: boolean
+        default: false
 
 permissions:
   contents: write            # commit the new data and update the release
@@ -15,22 +22,32 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
 
+      # Standard library only, so it runs before anything is installed. On days without a
+      # new report the rest of the update is skipped and the run takes a few seconds.
+      - name: Check for new reports
+        id: check
+        shell: bash
+        run: python3 scripts/check_new_reports.py 2>&1 | tee scrape.log
+
       - uses: actions/setup-python@v5
+        if: steps.check.outputs.has_work == 'true' || inputs.force
         with:
           python-version: "3.11"
           cache: pip
 
       - name: Install dependencies
+        if: steps.check.outputs.has_work == 'true' || inputs.force
         run: pip install -r requirements.txt
 
       - name: Fetch new reports and rebuild the dataset
         id: scrape
+        if: steps.check.outputs.has_work == 'true' || inputs.force
         shell: bash   # bash here runs with pipefail, so a scraper failure still fails the step
-        run: python cbsl_price_scraper.py --refresh-index 2>&1 | tee scrape.log
+        run: python cbsl_price_scraper.py --refresh-index 2>&1 | tee -a scrape.log
 
       - name: Check for warnings
         id: warn
@@ -43,6 +60,7 @@ jobs:
 
       - name: Commit new data
         id: commit
+        if: steps.scrape.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

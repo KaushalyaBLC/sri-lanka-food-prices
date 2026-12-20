@@ -45,7 +45,7 @@ in your shell history). To preview an alert without sending:
 
 | Situation | What it looks like | What to do |
 |---|---|---|
-| No report today | Run succeeds, "No new data." | Nothing. There is no report on weekends and public holidays. |
+| No report today | Run succeeds in a few seconds; "Check for new reports" shows `has_work=false` and the other steps are skipped | Nothing. There is no report on public holidays. To rebuild anyway, use **Run workflow** with "Rebuild even if there is no new report". |
 | CBSL site down or slow | Run fails in "Fetch new reports" with a connection or HTTP error | Nothing if it happens once; the next run picks up the missing reports. If it lasts several days, check the site in a browser. |
 | CBSL blocks GitHub's servers | Run fails with HTTP 403 every day while the site works in a browser | Do not try to get around the block. Run the scraper from your own computer and push the data, or contact CBSL. |
 | New item name | Warning "New item name" on the run summary | Add the name to `item_names.csv` (see [CONTRIBUTING.md](CONTRIBUTING.md#add-or-correct-an-item-name)). |

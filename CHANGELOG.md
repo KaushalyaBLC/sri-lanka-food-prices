@@ -27,6 +27,11 @@ the date of the change. Fixed copies of the data are on the monthly snapshot rel
 - `LICENSE` (MIT, for the code).
 
 ### Changed
+- The workflow runs Monday to Friday and first checks, without installing anything,
+  whether there is a new report (`scripts/check_new_reports.py`); if not, it stops after
+  a few seconds. "Run workflow" has an option to rebuild anyway.
+- The Excel file is written with XlsxWriter instead of openpyxl: about twice as fast and
+  a smaller file. `openpyxl` is no longer a dependency.
 - Column order: `section_std` and `item_std` follow `item`. Rows are sorted by date,
   `section_std`, `item_std`, price type and market.
 - The `wide` sheet of the Excel file uses `item_std`, so each product is one column for

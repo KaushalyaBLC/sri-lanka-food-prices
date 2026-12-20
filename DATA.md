@@ -175,8 +175,9 @@ until the parser is fixed (see below).
 
 ## Updates, versions and changes
 
-The GitHub Actions workflow runs every day at 14:30 UTC (8:00 PM Sri Lanka time). On a
-day with a new report it commits the new month's rows and refreshes the files on the
+The GitHub Actions workflow runs Monday to Friday at 14:30 UTC (8:00 PM Sri Lanka time).
+CBSL publishes on weekdays; a rare weekend report is picked up on Monday. On a day with
+a new report it commits the new month's rows and refreshes the files on the
 `data-latest` release. Each commit message gives the latest report date included.
 
 `data-latest` always holds the newest data and is replaced daily. For work that must be
