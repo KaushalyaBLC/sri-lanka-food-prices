@@ -24,7 +24,6 @@ jobs:
     env:
       # Only CBSL needs the Sri Lanka proxy. Git, gh, pip and the cache connect directly.
       NO_PROXY: github.com,githubusercontent.com,pypi.org,pythonhosted.org,blob.core.windows.net
-      no_proxy: github.com,githubusercontent.com,pypi.org,pythonhosted.org,blob.core.windows.net
     steps:
       - uses: actions/checkout@v4
 
