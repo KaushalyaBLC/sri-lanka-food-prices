@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Fetch a working Sri Lanka proxy and write HTTP(S)_PROXY into the environment.
+"""Fetch a working Sri Lanka proxy and write CBSL_PROXY into the environment.
+
+Only the scripts that read the CBSL site use CBSL_PROXY. The standard HTTP(S)_PROXY
+names are avoided on purpose: git, gh and pip would pick them up too.
 
 Usage:
   python3 scripts/get_proxy.py              # writes to $GITHUB_ENV (for Actions)
@@ -72,12 +75,7 @@ def main():
     proxy = find_working_proxy()
 
     if proxy:
-        lines = [
-            f"HTTP_PROXY={proxy}",
-            f"HTTPS_PROXY={proxy}",
-            f"http_proxy={proxy}",
-            f"https_proxy={proxy}",
-        ]
+        lines = [f"CBSL_PROXY={proxy}"]
         if print_env:
             for l in lines:
                 k, v = l.split("=", 1)

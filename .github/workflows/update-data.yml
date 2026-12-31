@@ -21,13 +21,12 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    env:
-      # Only CBSL needs the Sri Lanka proxy. Git, gh, pip and the cache connect directly.
-      NO_PROXY: github.com,githubusercontent.com,pypi.org,pythonhosted.org,.blob.core.windows.net
     steps:
       - uses: actions/checkout@v4
 
-      # Pull a live Sri Lanka proxy and export HTTP(S)_PROXY into the environment.
+      # Find a live Sri Lanka proxy and save it as CBSL_PROXY. Only the two scripts that read
+      # the CBSL site use that variable; git, gh, pip and the cache always connect directly.
+      # Do not rename it to HTTP(S)_PROXY: every later step would then go through the proxy.
       # Free LK proxies die fast, so we validate against cbsl.gov.lk before using them.
       - name: Fetch a working Sri Lanka proxy
         id: proxy
@@ -57,7 +56,7 @@ jobs:
         shell: bash
         run: |
           for attempt in 1 2 3; do
-            echo "=== Scrape attempt $attempt (proxy=${HTTPS_PROXY:-direct}) ==="
+            echo "=== Scrape attempt $attempt (proxy=${CBSL_PROXY:-direct}) ==="
             if python cbsl_price_scraper.py --refresh-index 2>&1 | tee -a scrape.log; then
               exit 0
             fi
