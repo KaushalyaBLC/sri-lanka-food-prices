@@ -34,8 +34,8 @@ Outputs (in the --out-dir folder, default "cbsl_output"):
 Re-running is cheap: downloaded PDFs and parsed results are cached.
 
 Proxy:
-    HTTP_PROXY / HTTPS_PROXY are read from the environment (set by
-    scripts/get_proxy.py in the GitHub workflow). If the proxy dies mid-run,
+    CBSL_PROXY is read from the environment (set by scripts/get_proxy.py in the
+    GitHub workflow) and used only for the CBSL site. If the proxy dies mid-run,
     the scraper asks scripts/get_proxy.py for a fresh one and retries.
 """
 
@@ -95,8 +95,7 @@ OUT_COLS = ["date", "section", "item", "unit", "price_type", "market", "prev_pri
 # ================================================================ proxy
 def _proxy_from_env():
     """Return the proxy URL configured in the environment, or None."""
-    return (os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
-            or os.environ.get("HTTP_PROXY") or os.environ.get("http_proxy"))
+    return os.environ.get("CBSL_PROXY") or None
 
 
 def _refresh_proxy():
@@ -110,7 +109,7 @@ def _refresh_proxy():
             text=True, timeout=120, stderr=subprocess.DEVNULL,
         )
         for line in out.splitlines():
-            if line.startswith("export HTTPS_PROXY="):
+            if line.startswith("export CBSL_PROXY="):
                 return line.split("=", 1)[1].strip()
     except Exception:
         pass

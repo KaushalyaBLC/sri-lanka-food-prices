@@ -79,7 +79,9 @@ def main():
 
     try:
         req = urllib.request.Request(LISTING + "?page=0", headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=60) as resp:
+        proxy = os.environ.get("CBSL_PROXY")  # set by get_proxy.py in the GitHub workflow
+        handlers = [urllib.request.ProxyHandler({"http": proxy, "https": proxy})] if proxy else []
+        with urllib.request.build_opener(*handlers).open(req, timeout=60) as resp:
             page = resp.read().decode("utf-8", errors="replace")
     except Exception as e:
         print(f"Could not read the CBSL listing ({e}); running the full update to report it.")
