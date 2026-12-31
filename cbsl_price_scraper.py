@@ -32,6 +32,11 @@ Outputs (in the --out-dir folder, default "cbsl_output"):
     cbsl_prices.csv    the same long table, faster to load in Python/Power BI
     monthly/YYYY-MM.csv  the same table split by month
 Re-running is cheap: downloaded PDFs and parsed results are cached.
+
+Proxy:
+    HTTP_PROXY / HTTPS_PROXY are read from the environment (set by
+    scripts/get_proxy.py in the GitHub workflow). If the proxy dies mid-run,
+    the scraper asks scripts/get_proxy.py for a fresh one and retries.
 """
 
 import argparse
@@ -39,6 +44,7 @@ import datetime as dt
 import html
 import os
 import re
+import subprocess
 import sys
 import time
 import urllib.parse
@@ -84,6 +90,37 @@ SECTIONS = set(SECTION_PAIRS)
 MARKET_WORDS = {"Pettah", "Dambulla", "Narahenpita", "Marandagahamula", "Peliyagoda", "Negombo"}
 NUM_RE = re.compile(r"^-?[\d,]+(\.\d+)?$")
 OUT_COLS = ["date", "section", "item", "unit", "price_type", "market", "prev_price", "price", "source_file"]
+
+
+# ================================================================ proxy
+def _proxy_from_env():
+    """Return the proxy URL configured in the environment, or None."""
+    return (os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy")
+            or os.environ.get("HTTP_PROXY") or os.environ.get("http_proxy"))
+
+
+def _refresh_proxy():
+    """Ask scripts/get_proxy.py for a new working proxy; return it or None."""
+    script = HERE / "scripts" / "get_proxy.py"
+    if not script.exists():
+        return None
+    try:
+        out = subprocess.check_output(
+            [sys.executable, str(script), "--print-env"],
+            text=True, timeout=120, stderr=subprocess.DEVNULL,
+        )
+        for line in out.splitlines():
+            if line.startswith("export HTTPS_PROXY="):
+                return line.split("=", 1)[1].strip()
+    except Exception:
+        pass
+    return None
+
+
+def _looks_like_proxy_error(e):
+    name = type(e).__name__
+    msg = str(e).lower()
+    return ("ProxyError" in name) or ("proxy" in msg) or ("tunnel" in msg)
 
 
 # ================================================================ warnings
@@ -197,6 +234,13 @@ def download_all(index, pdf_dir, cache_dir, delay, session):
                     not_found.add(r["file"])
         except requests.RequestException as e:
             status[r["file"]] = f"error: {e}"
+            # A dead proxy looks like a connection error on every file. Swap it for a
+            # fresh one once so the rest of the run can continue.
+            if _looks_like_proxy_error(e):
+                new_proxy = _refresh_proxy()
+                if new_proxy:
+                    session.proxies.update({"http": new_proxy, "https": new_proxy})
+                    print(f"Switched proxy to: {new_proxy}")
         print(f"[{i}/{len(todo)}] {r['date']} {r['file']}: {status[r['file']]}")
         recent = (dt.date.today() - r["date"]).days <= RECENT_DAYS
         if recent and status[r["file"]] != "downloaded":
@@ -375,6 +419,13 @@ def main():
         d.mkdir(parents=True, exist_ok=True)
 
     session = requests.Session()
+    proxy = _proxy_from_env()
+    if proxy:
+        session.proxies.update({"http": proxy, "https": proxy})
+        print(f"Using proxy: {proxy}")
+    else:
+        print("No proxy configured; connecting directly.")
+
     index = refresh_index(session, a.delay) if a.refresh_index else load_index()
     if index.empty:
         sys.exit(f"No report index. Put {INDEX_FILE.name} next to this script or use --refresh-index.")

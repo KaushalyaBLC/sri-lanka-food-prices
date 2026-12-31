@@ -3,9 +3,7 @@ name: Update CBSL price data
 on:
   schedule:
     - cron: "30 14 * * 1-5"  # 14:30 UTC = 8:00 PM Sri Lanka time, Monday to Friday
-                             # (CBSL reports are published on weekdays; a rare weekend
-                             # report is picked up on Monday)
-  workflow_dispatch:         # "Run workflow" button on the Actions tab
+  workflow_dispatch:
     inputs:
       force:
         description: "Rebuild even if there is no new report"
@@ -13,7 +11,7 @@ on:
         default: false
 
 permissions:
-  contents: write            # commit the new data and update the release
+  contents: write
 
 concurrency:
   group: update-data
@@ -26,8 +24,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      # Standard library only, so it runs before anything is installed. On days without a
-      # new report the rest of the update is skipped and the run takes a few seconds.
+      # Pull a live Sri Lanka proxy and export HTTP(S)_PROXY into the environment.
+      # Free LK proxies die fast, so we validate against cbsl.gov.lk before using them.
+      - name: Fetch a working Sri Lanka proxy
+        id: proxy
+        shell: bash
+        run: python3 scripts/get_proxy.py
+
+      # Standard library only, so it runs before anything is installed.
       - name: Check for new reports
         id: check
         shell: bash
@@ -43,11 +47,22 @@ jobs:
         if: steps.check.outputs.has_work == 'true' || inputs.force
         run: pip install -r requirements.txt
 
+      # Retry with a fresh proxy if the scrape fails (free proxies die mid-run).
       - name: Fetch new reports and rebuild the dataset
         id: scrape
         if: steps.check.outputs.has_work == 'true' || inputs.force
-        shell: bash   # bash here runs with pipefail, so a scraper failure still fails the step
-        run: python cbsl_price_scraper.py --refresh-index 2>&1 | tee -a scrape.log
+        shell: bash
+        run: |
+          for attempt in 1 2 3; do
+            echo "=== Scrape attempt $attempt (proxy=${HTTPS_PROXY:-direct}) ==="
+            if python cbsl_price_scraper.py --refresh-index 2>&1 | tee -a scrape.log; then
+              exit 0
+            fi
+            echo "Attempt $attempt failed; refreshing proxy..."
+            python3 scripts/get_proxy.py || true
+            eval "$(python3 scripts/get_proxy.py --print-env 2>/dev/null || true)"
+          done
+          exit 1
 
       - name: Check for warnings
         id: warn
@@ -119,5 +134,4 @@ jobs:
           MAIL_TO: ${{ secrets.MAIL_TO }}
           MAIL_FROM: ${{ secrets.MAIL_FROM }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
-        # standard library only, so this works even if installing dependencies failed
         run: python3 scripts/notify_email.py --status "${{ job.status }}" --log scrape.log
